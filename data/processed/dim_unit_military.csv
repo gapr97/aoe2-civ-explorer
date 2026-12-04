@@ -1,0 +1,235 @@
+﻿unit_id,name,building,node_type,is_unique,domain,civs_with_unit
+440,Petard,Castle,Unit,0,Land,57
+7,Skirmisher,Archery Range,Unit,0,Land,56
+21,War Galley,Dock,UnitUpgrade,0,Naval,56
+17,Trade Cog,Dock,Unit,0,Naval,56
+4,Archer,Archery Range,Unit,0,Land,56
+125,Monk,Fortified Church,Unit,0,Land,56
+529,Fire Ship,Dock,UnitUpgrade,0,Naval,56
+93,Spearman,Barracks,Unit,0,Land,56
+13,Fishing Ship,Dock,Unit,0,Naval,56
+545,Transport Ship,Dock,Unit,0,Naval,56
+539,Galley,Dock,Unit,0,Naval,56
+1105,Siege Tower,Siege Workshop,Unit,0,Land,56
+1103,Fire Galley,Dock,Unit,0,Naval,56
+2627,War Hulk,Dock,UnitUpgrade,0,Naval,56
+2626,Hulk,Dock,Unit,0,Naval,56
+6,Elite Skirmisher,Archery Range,UnitUpgrade,0,Land,55
+279,Scorpion,Siege Workshop,Unit,0,Land,55
+358,Pikeman,Barracks,UnitUpgrade,0,Land,54
+24,Crossbowman,Archery Range,UnitUpgrade,0,Land,54
+331,Trebuchet (Packed),Castle,Unit,0,Land,53
+442,Galleon,Dock,UnitUpgrade,0,Naval,53
+280,Mangonel,Siege Workshop,Unit,0,Land,52
+75,Man-at-Arms,Barracks,UnitUpgrade,0,Land,52
+74,Militia,Barracks,Unit,0,Land,52
+1258,Battering Ram,Siege Workshop,Unit,0,Land,52
+422,Capped Ram,Siege Workshop,UnitUpgrade,0,Land,51
+77,Long Swordsman,Barracks,UnitUpgrade,0,Land,51
+527,Demolition Ship,Dock,UnitUpgrade,0,Naval,50
+550,Onager,Siege Workshop,UnitUpgrade,0,Land,50
+1104,Demolition Raft,Dock,Unit,0,Naval,50
+448,Scout Cavalry,Stable,Unit,0,Land,50
+546,Light Cavalry,Stable,UnitUpgrade,0,Land,49
+473,Two-Handed Swordsman,Barracks,UnitUpgrade,0,Land,49
+2628,Carrack,Dock,UnitUpgrade,0,Naval,48
+359,Halberdier,Barracks,UnitUpgrade,0,Land,43
+38,Knight,Stable,Unit,0,Land,41
+283,Cavalier,Stable,UnitUpgrade,0,Land,39
+567,Champion,Barracks,UnitUpgrade,0,Land,39
+542,Heavy Scorpion,Siege Workshop,UnitUpgrade,0,Land,39
+532,Fast Fire Ship,Dock,UnitUpgrade,0,Naval,37
+420,Cannon Galleon,Dock,Unit,0,Naval,35
+548,Siege Ram,Siege Workshop,UnitUpgrade,0,Land,32
+39,Cavalry Archer,Archery Range,Unit,0,Land,31
+492,Arbalester,Archery Range,UnitUpgrade,0,Land,30
+441,Hussar,Stable,UnitUpgrade,0,Land,30
+474,Heavy Cavalry Archer,Archery Range,UnitUpgrade,0,Land,27
+36,Bombard Cannon,Siege Workshop,Unit,0,Land,25
+528,Heavy Demolition Ship,Dock,UnitUpgrade,0,Naval,25
+5,Hand Cannoneer,Archery Range,Unit,0,Land,23
+691,Elite Cannon Galleon,Dock,UnitUpgrade,0,Naval,20
+2700,Mounted Crossbowman,Archery Range,RegionalUnit,0,Land,15
+588,Siege Onager,Siege Workshop,UnitUpgrade,0,Land,15
+329,Camel Rider,Stable,RegionalUnit,0,Land,13
+330,Heavy Camel Rider,Stable,RegionalUnit,0,Land,12
+2633,Catapult Galleon,Dock,RegionalUnit,0,Naval,11
+2701,Heavy Mounted Crossbowman,Archery Range,RegionalUnit,0,Land,10
+569,Paladin,Stable,UnitUpgrade,0,Land,10
+1132,Battle Elephant,Stable,RegionalUnit,0,Land,6
+1795,Dromon,Dock,RegionalUnit,0,Naval,5
+1134,Elite Battle Elephant,Stable,RegionalUnit,0,Land,5
+1901,Fire Lancer,Barracks,RegionalUnit,0,Land,5
+1370,Steppe Lancer,Stable,RegionalUnit,0,Land,5
+1372,Elite Steppe Lancer,Stable,RegionalUnit,0,Land,5
+1903,Elite Fire Lancer,Barracks,RegionalUnit,0,Land,5
+1948,Lou Chuan,Dock,RegionalUnit,0,Naval,5
+2704,Elite Varangian Guard,Barracks,RegionalUnit,0,Land,5
+2703,Varangian Guard,Barracks,RegionalUnit,0,Land,5
+2550,Champi Scout,Barracks,RegionalUnit,0,Land,4
+2552,Champi Warrior,Barracks,RegionalUnit,0,Land,4
+1907,Heavy Rocket Cart,Siege Workshop,RegionalUnit,0,Land,4
+1904,Rocket Cart,Siege Workshop,RegionalUnit,0,Land,4
+185,Slinger,Archery Range,RegionalUnit,0,Land,4
+250,Longship,Dock,RegionalUnit,0,Naval,4
+2588,Champi Runner,Barracks,RegionalUnit,0,Land,4
+2554,Elite Champi Warrior,Barracks,RegionalUnit,0,Land,4
+1746,Siege Elephant,Siege Workshop,RegionalUnit,0,Land,4
+1744,Armored Elephant,Siege Workshop,RegionalUnit,0,Land,4
+533,Elite Longship,Dock,RegionalUnit,0,Naval,4
+1942,Traction Trebuchet,Siege Workshop,RegionalUnit,0,Land,3
+1944,Hei Guang Cavalry,Stable,RegionalUnit,0,Land,3
+1946,Heavy Hei Guang Cavalry,Stable,RegionalUnit,0,Land,3
+875,Elite Elephant Archer,Archery Range,RegionalUnit,0,Land,3
+873,Elephant Archer,Archery Range,RegionalUnit,0,Land,3
+751,Eagle Scout,Barracks,RegionalUnit,0,Land,2
+2587,Elite Temple Guard,Barracks,UniqueUnit,1,Land,2
+1707,Winged Hussar,Stable,UniqueUnit,1,Land,2
+752,Elite Eagle Warrior,Barracks,RegionalUnit,0,Land,2
+2586,Temple Guard,Barracks,UniqueUnit,1,Land,2
+753,Eagle Warrior,Barracks,RegionalUnit,0,Land,2
+232,Woad Raider,Castle,UniqueUnit,1,Land,1
+281,Throwing Axeman,Castle,UniqueUnit,1,Land,1
+207,Imperial Camel Rider,Stable,UniqueUnit,1,Land,1
+530,Elite Longbowman,Castle,UniqueUnit,1,Land,1
+46,Janissary,Castle,UniqueUnit,1,Land,1
+8,Longbowman,Castle,UniqueUnit,1,Land,1
+25,Teutonic Knight,Castle,UniqueUnit,1,Land,1
+11,Mangudai,Castle,UniqueUnit,1,Land,1
+40,Cataphract,Castle,UniqueUnit,1,Land,1
+41,Huskarl,Castle,UniqueUnit,1,Land,1
+282,Mameluke,Castle,UniqueUnit,1,Land,1
+239,War Elephant,Castle,UniqueUnit,1,Land,1
+531,Elite Throwing Axeman,Castle,UniqueUnit,1,Land,1
+558,Elite War Elephant,Castle,UniqueUnit,1,Land,1
+559,Elite Chu Ko Nu,Castle,UniqueUnit,1,Land,1
+556,Elite Mameluke,Castle,UniqueUnit,1,Land,1
+555,Elite Huskarl,Castle,UniqueUnit,1,Land,1
+554,Elite Teutonic Knight,Castle,UniqueUnit,1,Land,1
+557,Elite Janissary,Castle,UniqueUnit,1,Land,1
+560,Elite Samurai,Castle,UniqueUnit,1,Land,1
+694,Elite Berserk,Castle,UniqueUnit,1,Land,1
+692,Berserk,Castle,UniqueUnit,1,Land,1
+561,Elite Mangudai,Castle,UniqueUnit,1,Land,1
+726,Elite Jaguar Warrior,Castle,UniqueUnit,1,Land,1
+725,Jaguar Warrior,Castle,UniqueUnit,1,Land,1
+755,Tarkan,Castle,UniqueUnit,1,Land,1
+73,Chu Ko Nu,Castle,UniqueUnit,1,Land,1
+291,Samurai,Castle,UniqueUnit,1,Land,1
+1013,Gbeto,Castle,UniqueUnit,1,Land,1
+1012,Elite Genitour,Archery Range,UniqueUnit,1,Land,1
+1010,Genitour,Archery Range,UniqueUnit,1,Land,1
+1009,Elite Camel Archer,Castle,UniqueUnit,1,Land,1
+1007,Camel Archer,Castle,UniqueUnit,1,Land,1
+1006,Elite Caravel,Dock,UniqueUnit,1,Naval,1
+1004,Caravel,Dock,UniqueUnit,1,Naval,1
+1003,Elite Organ Gun,Castle,UniqueUnit,1,Land,1
+1001,Organ Gun,Castle,UniqueUnit,1,Land,1
+887,Elite Tarkan,Stable,UniqueUnit,1,Land,1
+882,Condottiero,Barracks,UniqueUnit,1,Land,1
+881,Elite Kamayuk,Castle,UniqueUnit,1,Land,1
+879,Kamayuk,Castle,UniqueUnit,1,Land,1
+878,Elite Boyar,Castle,UniqueUnit,1,Land,1
+876,Boyar,Castle,UniqueUnit,1,Land,1
+869,Magyar Huszar,Castle,UniqueUnit,1,Land,1
+871,Elite Magyar Huszar,Castle,UniqueUnit,1,Land,1
+866,Genoese Crossbowman,Castle,UniqueUnit,1,Land,1
+868,Elite Genoese Crossbowman,Castle,UniqueUnit,1,Land,1
+832,Elite Turtle Ship,Dock,UniqueUnit,1,Naval,1
+831,Turtle Ship,Dock,UniqueUnit,1,Naval,1
+827,War Wagon,Castle,UniqueUnit,1,Land,1
+829,Elite War Wagon,Castle,UniqueUnit,1,Land,1
+771,Conquistador,Castle,UniqueUnit,1,Land,1
+765,Elite Plumed Archer,Castle,UniqueUnit,1,Land,1
+775,Missionary,Monastery,UniqueUnit,1,Land,1
+773,Elite Conquistador,Castle,UniqueUnit,1,Land,1
+763,Plumed Archer,Castle,UniqueUnit,1,Land,1
+534,Elite Woad Raider,Castle,UniqueUnit,1,Land,1
+553,Elite Cataphract,Castle,UniqueUnit,1,Land,1
+1263,Flaming Camel,Siege Workshop,UniqueUnit,1,Land,1
+1655,Coustillier,Castle,UniqueUnit,1,Land,1
+1660,Serjeant,Donjon,UniqueUnit,1,Land,1
+1661,Elite Serjeant,Donjon,UniqueUnit,1,Land,1
+1657,Elite Coustillier,Castle,UniqueUnit,1,Land,1
+1701,Obuch,Castle,UniqueUnit,1,Land,1
+1302,Dragon Ship,Dock,UniqueUnit,1,Naval,1
+1254,Konnik,Krepost,UniqueUnit,1,Land,1
+1122,Elite Ballista Elephant,Castle,UniqueUnit,1,Land,1
+1128,Elite Arambai,Castle,UniqueUnit,1,Land,1
+1120,Ballista Elephant,Castle,UniqueUnit,1,Land,1
+1123,Karambit Warrior,Castle,UniqueUnit,1,Land,1
+1125,Elite Karambit Warrior,Castle,UniqueUnit,1,Land,1
+1129,Rattan Archer,Castle,UniqueUnit,1,Land,1
+1131,Elite Rattan Archer,Castle,UniqueUnit,1,Land,1
+1126,Arambai,Castle,UniqueUnit,1,Land,1
+1155,Imperial Skirmisher,Archery Range,UniqueUnit,1,Land,1
+1230,Elite Keshik,Castle,UniqueUnit,1,Land,1
+1227,Elite Konnik,Castle,UniqueUnit,1,Land,1
+1228,Keshik,Castle,UniqueUnit,1,Land,1
+1234,Leitis,Castle,UniqueUnit,1,Land,1
+1233,Elite Kipchak,Castle,UniqueUnit,1,Land,1
+1231,Kipchak,Castle,UniqueUnit,1,Land,1
+1236,Elite Leitis,Castle,UniqueUnit,1,Land,1
+1016,Shotel Warrior,Castle,UniqueUnit,1,Land,1
+1018,Elite Shotel Warrior,Castle,UniqueUnit,1,Land,1
+1015,Elite Gbeto,Castle,UniqueUnit,1,Land,1
+1792,Elite Centurion,Castle,UniqueUnit,1,Land,1
+1790,Centurion,Castle,UniqueUnit,1,Land,1
+1761,Elite Ratha,Castle,UniqueUnit,1,Land,1
+1759,Ratha,Castle,UniqueUnit,1,Land,1
+1755,Camel Scout,Stable,UniqueUnit,1,Land,1
+1753,Elite Shrivamsha Rider,Stable,UniqueUnit,1,Land,1
+1751,Shrivamsha Rider,Stable,UniqueUnit,1,Land,1
+1750,Thirisadai,Dock,UniqueUnit,1,Naval,1
+1749,Elite Ghulam,Castle,UniqueUnit,1,Land,1
+1747,Ghulam,Castle,UniqueUnit,1,Land,1
+1743,Elite Chakram Thrower,Castle,UniqueUnit,1,Land,1
+1737,Elite Urumi Swordsman,Castle,UniqueUnit,1,Land,1
+1741,Chakram Thrower,Castle,UniqueUnit,1,Land,1
+1699,Flemish Militia,Barracks,UniqueUnit,1,Land,1
+1735,Urumi Swordsman,Castle,UniqueUnit,1,Land,1
+1709,Houfnice,Siege Workshop,UniqueUnit,1,Land,1
+1706,Elite Hussite Wagon,Castle,UniqueUnit,1,Land,1
+1704,Hussite Wagon,Castle,UniqueUnit,1,Land,1
+1703,Elite Obuch,Castle,UniqueUnit,1,Land,1
+1911,Grenadier,Archery Range,UniqueUnit,1,Land,1
+1920,Liao Dao,Castle,UniqueUnit,1,Land,1
+1811,Warrior Priest,Fortified Church,UniqueUnit,1,Land,1
+1805,Elite Monaspa,Castle,UniqueUnit,1,Land,1
+1803,Monaspa,Castle,UniqueUnit,1,Land,1
+1813,Savar,Stable,UniqueUnit,1,Land,1
+1793,Legionary,Barracks,UniqueUnit,1,Land,1
+1800,Composite Bowman,Castle,UniqueUnit,1,Land,1
+1802,Elite Composite Bowman,Castle,UniqueUnit,1,Land,1
+1970,Elite Fire Archer,Castle,UniqueUnit,1,Land,1
+1968,Fire Archer,Castle,UniqueUnit,1,Land,1
+1966,Liu Bei,Castle,UniqueUnit,1,Land,1
+1962,War Chariot,Siege Workshop,UniqueUnit,1,Land,1
+1961,Elite White Feather Guard,Castle,UniqueUnit,1,Land,1
+1959,White Feather Guard,Castle,UniqueUnit,1,Land,1
+1954,Cao Cao,Castle,UniqueUnit,1,Land,1
+1952,Xianbei Raider,Archery Range,UniqueUnit,1,Land,1
+1951,Elite Tiger Cavalry,Castle,UniqueUnit,1,Land,1
+1949,Tiger Cavalry,Castle,UniqueUnit,1,Land,1
+1923,Mounted Trebuchet,Siege Workshop,UniqueUnit,1,Land,1
+1922,Elite Liao Dao,Castle,UniqueUnit,1,Land,1
+1908,Iron Pagoda,Castle,UniqueUnit,1,Land,1
+1910,Elite Iron Pagoda,Castle,UniqueUnit,1,Land,1
+1974,Jian Swordsman,Barracks,UniqueUnit,1,Land,1
+2562,Guecha Warrior,Castle,UniqueUnit,1,Land,1
+2584,Elite Ibirapema Warrior,Barracks,UniqueUnit,1,Land,1
+2582,Ibirapema Warrior,Barracks,UniqueUnit,1,Land,1
+2581,Elite Blackwood Archer,Castle,UniqueUnit,1,Land,1
+2579,Blackwood Archer,Castle,UniqueUnit,1,Land,1
+2569,Bolas Rider,Archery Range,UniqueUnit,1,Land,1
+2571,Elite Bolas Rider,Archery Range,UniqueUnit,1,Land,1
+2568,Elite Kona,Castle,UniqueUnit,1,Land,1
+2566,Kona,Castle,UniqueUnit,1,Land,1
+1978,Sun Jian,Castle,UniqueUnit,1,Land,1
+2564,Elite Guecha Warrior,Castle,UniqueUnit,1,Land,1
+2705,Hearth Troop,Castle,UniqueUnit,1,Land,1
+2706,Elite Hearth Troop,Castle,UniqueUnit,1,Land,1
+2708,Jarl,Castle,UniqueUnit,1,Land,1
+2709,Elite Jarl,Castle,UniqueUnit,1,Land,1
+2711,Jomsviking,Castle,UniqueUnit,1,Land,1
+2712,Elite Jomsviking,Castle,UniqueUnit,1,Land,1

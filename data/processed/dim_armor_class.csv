@@ -1,0 +1,35 @@
+﻿class_id,class_name,is_base
+1,Infantry,0
+2,Turtle Ships,0
+3,Pierce (base),1
+4,Melee (base),1
+5,Elephants,0
+8,Cavalry,0
+11,All Buildings,0
+13,Stone Defense,0
+14,Predator Animals,0
+15,Archers,0
+16,Ships,0
+17,Rams / Siege Towers,0
+18,Trees,0
+19,Unique Units,0
+20,Siege Weapons,0
+21,Standard Buildings,0
+22,Walls & Gates,0
+23,Gunpowder Units,0
+25,Monks,0
+26,Castles,0
+27,Spearmen,0
+28,Cavalry Archers,0
+29,Eagle Warriors,0
+30,Camels,0
+31,Leitis armor (?),0
+32,Condottieri,0
+34,Fishing Ships,0
+35,Mamelukes,0
+36,Heroes,0
+37,Heavy Siege / Wagons (?),0
+38,Skirmishers,0
+39,Camels - Royal Heirs (?),0
+41,Fire Ships,0
+60,Warships,0
