@@ -1,0 +1,59 @@
+﻿civ,text,line_affected
+Bengalis,Cavalry +2 attack vs. Skirmishers,Cavalry
+Bohemians,Blacksmiths and Universities cost -100 wood,Villagers/Eco
+Bulgarians,Blacksmith and Siege Workshop technologies cost -50% food,Military (general)
+Byzantines,"Camel Riders, Skirmishers and Spearman-line cost -25%",Military (general)
+Celts,Stronghold (Castles and Watch Tower-line attack +33% faster; Castles heal allied Infantry in a 7 tile radius),Defence
+Chinese,"Start with +3 Villagers, but -50 wood and -200 food",Villagers/Eco
+Cumans,Archery Ranges and Stables cost -75 wood,Military (general)
+Cumans,"Steppe Husbandry (Scout Cavalry-line, Steppe Lancers and Cavalry Archers train +100% faster)",Cavalry
+Cumans,Cuman Mercenaries (All team members can train 5 free Elite Kipchaks per Castle),Cavalry Archer
+Danes,Barracks and Siege Workshop upgrades cost -66% gold,Military (general)
+Dravidians,Skirmishers and Elephant Archers attack +25% faster,Archery
+Dravidians,Wootz Steel (Infantry and Cavalry attacks ignore armor),Military (general)
+Dravidians,Docks provide +5 population space,Villagers/Eco
+Ethiopians,Receive +100 gold and +100 food when advancing to the next Age,Villagers/Eco
+Ethiopians,Outposts +3 line of sight and cost no stone,Defence
+Franks,Ordonnance Companies (Mounted Crossbowmen cost -40% gold),Cavalry Archer
+Georgians,Fortified Churches provide Villagers in a 9 tiles radius with +10% work rate,Villagers/Eco
+Huns,"Do not need houses, but start with -100 wood",Villagers/Eco
+Huns,"On Nomadic maps, the first Town Center spawns a scouting Horse",Villagers/Eco
+Incas,Villagers affected by Infantry Blacksmith upgrades starting in Castle Age,Villagers/Eco
+Japanese,"Mills, Lumber- and Mining Camps cost -50%",Villagers/Eco
+Jurchens,Mounted Units and Fire Lancers attack +25% faster starting in Feudal Age,Cavalry
+Khitans,"Skirmishers, Spearman-, and Scout Cavalry-line train and upgrade +15% faster",Military (general)
+Koreans,Ranged Soldiers and Infantry cost -50% wood,Military (general)
+Koreans,Archer armor and tower upgrades free (Bombard Tower requires Chemistry),Archery
+Lithuanians,Each garrisoned Relic provides +1 attack to Knight-line and Leitis (maximum +4),Cavalry
+Lithuanians,Hill Forts (Town Centers +3 range),Defence
+Magyars,Corvinian Army (Magyar Huszar gold cost is replaced by additional food cost),Cavalry
+Malians,Tigui (Town Centers fire arrows without garrison),Defence
+Malians,Universities work +80% faster,Defence
+Mapuche,Enemy Castles are revealed on the map,Military (general)
+Muisca,Advancing to the next Age costs -50% gold,Villagers/Eco
+Muisca,Settlements cost -33% and heal nearby units,Villagers/Eco
+Persians,Start with +50 wood and +50 food,Villagers/Eco
+Persians,Town Centers and Docks +100% HP and work +5/10/15/20% faster in Dark/Feudal/Castle/Imperial Age,Villagers/Eco
+Persians,"Citadels (Castles +4 attack, +3 vs. Rams, +3 vs. Infantry and receive -25% bonus damage)",Defence
+Portuguese,All units cost -20% gold,Military (general)
+Portuguese,Can build Feitoria in Imperial Age,Villagers/Eco
+Saxons,"Mills, Lumber- and Mining Camps provide +35 food and +10 stone when built",Villagers/Eco
+Sicilians,First Crusade (Up to 5 Town Centers spawn 5 Serjeants each; units more resistant to conversion),Infantry
+Slavs,Military buildings (except Castles) provide +5 population space,Military (general)
+Spanish,Blacksmith upgrades cost no gold,Military (general)
+Tatars,New Town Centers spawn 2 Sheep starting in Castle Age,Food
+Teutons,Infantry and Mounted Units +1/+2 melee armor in Castle/Imperial Age,Military (general)
+Teutons,"Crenellations (Castles +3 range, garrisoned Infantry fires arrows)",Defence
+Teutons,Units more resistant to conversion,Military (general)
+Tupi,Archery Range and Barracks upgrades cost -50% food,Military (general)
+Varangians,Bloodlines and Caravan effects +50%,Cavalry
+Varangians,Varangian Guards attack +25% faster and generate +50% gold,Infantry
+Varangians,Gothikon (Varangian Guards throw axes periodically),Infantry
+Varangians,Knight-line +1 attack vs. Infantry,Cavalry
+Vietnamese,Enemy Town Centers are revealed at the start of the game,Military (general)
+Vietnamese,Economic upgrades cost no wood and research +100% faster,Villagers/Eco
+Vietnamese,Paper Money (Lumberjacks slowly generate gold in addition to wood),Gold
+Vikings,Bogsveigar (Archer-line and Longships +1 attack),Archery
+Wei,Tuntian (Soldiers passively produce food),Food
+Wei,Cavalry +2 attack vs. Siege Weapons,Cavalry
+Wu,Military production buildings and Docks provide +55 food when built,Food

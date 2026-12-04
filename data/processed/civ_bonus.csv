@@ -1,400 +1,393 @@
-﻿bonus_id,civ,type,text,category,line_affected
-1,Armenians,Civ Bonus,Mule Carts cost -25%,,
-2,Armenians,Civ Bonus,Mule Cart technology effects +40%,,
-3,Armenians,Civ Bonus,Spearman- and Militia-line upgrades (except Man-at-Arms) available one age earlier,,
-4,Armenians,Civ Bonus,First Fortified Church receives a free Relic,,
-5,Armenians,Civ Bonus,Galley-line and Dromons fire an additional projectile,,
-6,Armenians,Unique Tech,Cilician Fleet (Demolition Ships +20% blast radius; Galley-line and Dromons +1 range),,
-7,Armenians,Unique Tech,Fereters (Infantry (except Spearman-line) +30 HP; Warrior Priests heal +100% faster),,
-8,Armenians,Team Bonus,Infantry +2 line of sight,,
-9,Aztecs,Civ Bonus,Start with +50 gold,,
-10,Aztecs,Civ Bonus,Villagers carry +3,,
-11,Aztecs,Civ Bonus,Military Units train +15% faster,,
-12,Aztecs,Civ Bonus,Monks gain +5 HP for each researched Monastery technology,,
-13,Aztecs,Unique Tech,"Atlatl (Skirmishers +1 attack, +1 range)",,
-14,Aztecs,Unique Tech,Garland Wars (Infantry +4 attack),,
-15,Aztecs,Team Bonus,Relics generate +33% gold,,
-16,Bengalis,Civ Bonus,Town Centers spawn 2 Villagers when the next Age is reached,,
-17,Bengalis,Civ Bonus,Cavalry +2 attack vs. Skirmishers,,
-18,Bengalis,Civ Bonus,Elephant Units receive -25% bonus damage and are more resistant to conversion,,
-19,Bengalis,Civ Bonus,Monks +3 melee/+3 pierce armor,,
-20,Bengalis,Civ Bonus,Ships regenerate 15 HP per minute,,
-21,Bengalis,Unique Tech,Paiks (Rathas and Elephant Units attack +20% faster),,
-22,Bengalis,Unique Tech,Mahayana (Villagers and Monks take -10% population space),,
-23,Bengalis,Team Bonus,Trade Units generate +10% food in addition to gold,,
-24,Berbers,Civ Bonus,"Villagers move +5% faster in Dark Age, +10% faster starting in Feudal Age",,
-25,Berbers,Civ Bonus,Stable Units cost -15/20% in Castle/Imperial Age,,
-26,Berbers,Civ Bonus,Ships move +10% faster,,
-27,Berbers,Unique Tech,Kasbah (Team Castles work +25% faster),,
-28,Berbers,Unique Tech,Maghrebi Camels (Camel Units regenerate 15 HP per minute),,
-29,Berbers,Team Bonus,Genitour available at the Archery Range starting in Castle Age,,
-30,Bohemians,Civ Bonus,Mining Camp technologies free,,
-31,Bohemians,Civ Bonus,Blacksmiths and Universities cost -100 wood,,
-32,Bohemians,Civ Bonus,Spearman-line deals +25% bonus damage,,
-33,Bohemians,Civ Bonus,Fervor and Sanctity affect Villagers,,
-34,Bohemians,Civ Bonus,Chemistry and Hand Cannoneer available in Castle Age,,
-35,Bohemians,Unique Tech,Wagenburg Tactics (Gunpowder Units move +10% faster),,
-36,Bohemians,Unique Tech,Hussite Reforms (Monks and Monastery technologies gold cost is replaced by food cost),,
-37,Bohemians,Team Bonus,Markets work +80% faster,,
-38,Britons,Civ Bonus,Shepherds work +25% faster,,
-39,Britons,Civ Bonus,Town Centers cost -50% wood starting in Castle Age,,
-40,Britons,Civ Bonus,Foot Archers +1/+2 range in Castle/Imperial Age,,
-41,Britons,Unique Tech,Yeomen (Foot Archers and Skirmisher-line +1 range; Watch Tower-line +2 attack),,
-42,Britons,Unique Tech,Warwolf (Trebuchets deal blast damage and are more accurate),,
-43,Britons,Team Bonus,Archery Ranges work +10% faster,,
-44,Bulgarians,Civ Bonus,Militia-line upgrades free,,
-45,Bulgarians,Civ Bonus,Blacksmith and Siege Workshop technologies cost -50% food,,
-46,Bulgarians,Civ Bonus,Town Centers cost -50% stone,,
-47,Bulgarians,Civ Bonus,Can build Krepost in Castle Age,,
-48,Bulgarians,Unique Tech,Stirrups (Cavalry attacks +33% faster),,
-49,Bulgarians,Unique Tech,Bagains (Militia-line +5 melee armor),,
-50,Bulgarians,Team Bonus,Blacksmiths work +80% faster,,
-51,Burgundians,Civ Bonus,Economic upgrades available one age earlier and cost -40% food,,
-52,Burgundians,Civ Bonus,Stable technologies cost -50%,,
-53,Burgundians,Civ Bonus,Cavalier upgrade available in Castle Age,,
-54,Burgundians,Civ Bonus,Gunpowder Units +25% attack,,
-55,Burgundians,Unique Tech,Burgundian Vineyards (Farmers slowly generate gold in addition to food),,
-56,Burgundians,Unique Tech,Flemish Revolution (All existing Villagers are transformed to Flemish Militia),,
-57,Burgundians,Team Bonus,Relics generate food in addition to gold,,
-58,Burmese,Civ Bonus,Lumber Camp technologies free,,
-59,Burmese,Civ Bonus,Infantry +1/+2/+3 attack in Feudal/Castle/Imperial Age,,
-60,Burmese,Civ Bonus,Battle Elephants +1 melee/+1 pierce armor,,
-61,Burmese,Civ Bonus,Monastery technologies cost -50%,,
-62,Burmese,Unique Tech,Manipur Cavalry (Cavalry +4 attack vs. Ranged Soldiers),,
-63,Burmese,Unique Tech,Howdah (Battle Elephants +1 melee/+1 pierce armor),,
-64,Burmese,Team Bonus,Relics visible on the map at the start of the game,,
-65,Byzantines,Civ Bonus,Buildings +10/20/30/40% HP in Dark/Feudal/,,
-66,Byzantines,Civ Bonus,Castle/Imperial Age,,
-67,Byzantines,Civ Bonus,"Camel Riders, Skirmishers and Spearman-line cost -25%",,
-68,Byzantines,Civ Bonus,"Town Watch, Town Patrol free",,
-69,Byzantines,Civ Bonus,Advancing to Imperial Age costs -33%,,
-70,Byzantines,Civ Bonus,Fire Ships and Dromons attack +25% faster,,
-71,Byzantines,Unique Tech,Greek Fire (Fire Ships +1 range; Dromons and Bombard Towers increased blast radius),,
-72,Byzantines,Unique Tech,Logistica (Cataphracts and Varangian Guards deal trample damage),,
-73,Byzantines,Team Bonus,Monks heal +100% faster,,
-74,Celts,Civ Bonus,Lumberjacks work +15% faster,,
-75,Celts,Civ Bonus,Livestock animals within Celt unit line of sight cannot be stolen,,
-76,Celts,Civ Bonus,Infantry moves +5/10/15/20% faster in Dark/Feudal/,,
-77,Celts,Civ Bonus,Castle/Imperial Age,,
-78,Celts,Civ Bonus,Siege Weapons attack +25% faster,,
-79,Celts,Unique Tech,Stronghold (Castles and Watch Tower-line attack +33% faster; Castles heal allied Infantry in a 7 tile radius),,
-80,Celts,Unique Tech,Furor Celtica (Siege Weapons +40% HP),,
-81,Celts,Team Bonus,Siege Workshops work +20% faster,,
-82,Chinese,Civ Bonus,"Start with +3 Villagers, but -50 wood and -200 food",,
-83,Chinese,Civ Bonus,Technologies cost -5/10/15% in Feudal/Castle/Imperial Age,,
-84,Chinese,Civ Bonus,Town Centers +7 line of sight and provide +15 population space,,
-85,Chinese,Civ Bonus,Fire Lancers and Fire Ships move +5/10% faster in Castle/Imperial Age,,
-86,Chinese,Unique Tech,"Great Wall (Walls, Watch Tower-line and Bombard Towers +30% HP)",,
-87,Chinese,Unique Tech,"Rocketry (Scorpions, Rocket Carts and Lou Chuans +25% attack; Lou Chuans fire rockets)",,
-88,Chinese,Team Bonus,Farms +10% food,,
-89,Cumans,Civ Bonus,One additional Town Center can be built in Feudal Age,,
-90,Cumans,Civ Bonus,Mounted Units move +5/10/15% faster in Feudal/,,
-91,Cumans,Civ Bonus,Castle/Imperial Age,,
-92,Cumans,Civ Bonus,Archery Ranges and Stables cost -75 wood,,
-93,Cumans,Civ Bonus,Siege Workshop and Battering Ram available in Feudal Age; Capped Ram available in Castle Age,,
-94,Cumans,Unique Tech,"Steppe Husbandry (Scout Cavalry-line, Steppe Lancers and Cavalry Archers train +100% faster)",,
-95,Cumans,Unique Tech,Cuman Mercenaries (All team members can train 5 free Elite Kipchaks per Castle),,
-96,Cumans,Team Bonus,Palisade Walls +33% HP,,
-97,Danes,Civ Bonus,Fishing Ships and Villagers drop off +5% food,,
-98,Danes,Civ Bonus,Loot 25% of the resource cost of each destroyed building,,
-99,Danes,Civ Bonus,Barracks and Siege Workshop upgrades cost -66% gold,,
-100,Danes,Civ Bonus,Varangian Guards and Longships move +10% faster,,
-101,Danes,Unique Tech,Hamask (Infantry deal more damage as they lose HP),,
-102,Danes,Unique Tech,Northmen's Fury (Mangonel-line and Catapult Galleons +1 range; Siege Weapons and Siege Warships +40% attack vs buildings),,
-103,Danes,Team Bonus,Siege Weapons +2 line of sight,,
-104,Dravidians,Civ Bonus,Fishermen and Fishing Ships carry +15,,
-105,Dravidians,Civ Bonus,Receive +200 wood when advancing to the next Age,,
-106,Dravidians,Civ Bonus,Skirmishers and Elephant Archers attack +25% faster,,
-107,Dravidians,Civ Bonus,Barracks technologies cost -50%,,
-108,Dravidians,Civ Bonus,Siege Weapons cost -33% wood,,
-109,Dravidians,Unique Tech,Medical Corps (Elephant Units regenerate 30 HP per minute),,
-110,Dravidians,Unique Tech,Wootz Steel (Infantry and Cavalry attacks ignore armor),,
-111,Dravidians,Team Bonus,Docks provide +5 population space,,
-112,Ethiopians,Civ Bonus,Receive +100 gold and +100 food when advancing to the next Age,,
-113,Ethiopians,Civ Bonus,Foot Archers attack +18% faster,,
-114,Ethiopians,Civ Bonus,Pikeman upgrade free,,
-115,Ethiopians,Unique Tech,Royal Heirs (Shotel Warriors and Camel Riders receive -3 damage from Mounted Units),,
-116,Ethiopians,Unique Tech,Torsion Engines (Siege Workshop Units' blast radius increased),,
-117,Ethiopians,Team Bonus,Outposts +3 line of sight and cost no stone,,
-118,Franks,Civ Bonus,Foragers work +15% faster,,
-119,Franks,Civ Bonus,Mill technologies free,,
-120,Franks,Civ Bonus,Mounted Units +20% HP starting in Feudal Age,,
-121,Franks,Civ Bonus,Castles cost -15/25% in Castle/Imperial Age,,
-122,Franks,Unique Tech,Ordonnance Companies (Mounted Crossbowmen cost -40% gold),,
-123,Franks,Unique Tech,Chivalry (Stables work +40% faster),,
-124,Franks,Team Bonus,Knight-line +2 line of sight,,
-125,Georgians,Civ Bonus,Start with a Mule Cart,,
-126,Georgians,Civ Bonus,Units and buildings receive -15% damage when located on higher elevation,,
-127,Georgians,Civ Bonus,Mounted Units regenerate 2/8/14 HP per minute in Feudal/Castle/Imperial Age,,
-128,Georgians,Civ Bonus,Fortified Churches provide Villagers in a 9 tiles radius with +10% work rate,,
-129,Georgians,Unique Tech,Svan Towers (Fortifications +2 attack; Watch Tower-line deals pass through damage),,
-130,Georgians,Unique Tech,Aznauri Cavalry (Mounted Units take -20% population space),,
-131,Georgians,Team Bonus,Building repairs cost -25%,,
-132,Goths,Civ Bonus,Loom is researched instantly,,
-133,Goths,Civ Bonus,Hunters carry +15; hunted animals last +20% longer,,
-134,Goths,Civ Bonus,Infantry costs -15/20/25/30% in Dark/Feudal/Castle/,,
-135,Goths,Civ Bonus,Imperial Age,,
-136,Goths,Civ Bonus,Infantry +1/+2/+3 attack vs. buildings in Feudal/,,
-137,Goths,Civ Bonus,Castle/Imperial Age,,
-138,Goths,Civ Bonus,+10 population space in Imperial Age,,
-139,Goths,Unique Tech,Anarchy (Huskarls can be trained at Barracks),,
-140,Goths,Unique Tech,Perfusion (Barracks work +100% faster),,
-141,Goths,Team Bonus,Barracks work +20% faster,,
-142,Gurjaras,Civ Bonus,Start with 2 Forage Bushes,,
-143,Gurjaras,Civ Bonus,Can garrison livestock in Mills to passively produce food,,
-144,Gurjaras,Civ Bonus,Mounted Units deal +20/30/40% bonus damage in Feudal/Castle/Imperial Age,,
-145,Gurjaras,Unique Tech,Kshatriyas (Military Units cost -25% food),,
-146,Gurjaras,Unique Tech,Frontier Guards (Camel Riders and Elephant Archers +4 melee armor),,
-147,Gurjaras,Team Bonus,Camel and Elephant Units train +25% faster,,
-148,Hindustanis,Civ Bonus,Villagers cost -8/13/18/23% in Dark/Feudal/Castle/,,
-149,Hindustanis,Civ Bonus,Imperial Age,,
-150,Hindustanis,Civ Bonus,Camel Riders attack +20% faster,,
-151,Hindustanis,Civ Bonus,Gunpowder Units +1 melee/+1 pierce armor,,
-152,Hindustanis,Civ Bonus,Can build Caravanserai in Imperial Age,,
-153,Hindustanis,Unique Tech,Grand Trunk Road (All gold income +10% faster; Market trading fee reduced to 10%),,
-154,Hindustanis,Unique Tech,Shatagni (Hand Cannoneers +2 range),,
-155,Hindustanis,Team Bonus,Scout Cavalry-line and Camel Units +2 attack vs. buildings,,
-156,Huns,Civ Bonus,"Do not need houses, but start with -100 wood",,
-157,Huns,Civ Bonus,Cavalry Archers cost -10/20% in Castle/Imperial Age,,
-158,Huns,Civ Bonus,Trebuchets fire more accurately at units and small targets,,
-159,Huns,Civ Bonus,"On Nomadic maps, the first Town Center spawns a scouting Horse",,
-160,Huns,Unique Tech,Marauders (Tarkans can be trained at Stables),,
-161,Huns,Unique Tech,Atheism (Enemy Relics generate -50% resources; Wonder and Relic victory takes +100 years),,
-162,Huns,Team Bonus,Stables work +20% faster,,
-163,Incas,Civ Bonus,Houses and Settlements provide +5 population space,,
-164,Incas,Civ Bonus,Buildings cost -15% stone,,
-165,Incas,Civ Bonus,Military Units cost -15/20/25/30% food in Dark/Feudal/Castle/Imperial Age,,
-166,Incas,Civ Bonus,Villagers affected by Infantry Blacksmith upgrades starting in Castle Age,,
-167,Incas,Unique Tech,Andean Sling (Skirmishers and Slingers no minimum range; Slingers +1 attack),,
-168,Incas,Unique Tech,"Fabric Shields (Kamayuks, Slingers and Champi Warriors +1 melee/+1 pierce armor)",,
-169,Incas,Team Bonus,Start with a free Llama,,
-170,Italians,Civ Bonus,Advancing to the next Age costs -15%,,
-171,Italians,Civ Bonus,Foot Archers and Condottieri +1 melee/+1 pierce armor,,
-172,Italians,Civ Bonus,Dock and University technologies cost -25%,,
-173,Italians,Civ Bonus,Gunpowder Units cost -20%,,
-174,Italians,Civ Bonus,Fishing Ships cost -15%,,
-175,Italians,Unique Tech,Silk Road (Trade Units cost -50%),,
-176,Italians,Unique Tech,Pirotechnia (Hand Cannoneers deal +15% pass through damage and are more accurate),,
-177,Italians,Team Bonus,Condottiero available at the Barracks in Imperial Age,,
-178,Japanese,Civ Bonus,"Mills, Lumber- and Mining Camps cost -50%",,
-179,Japanese,Civ Bonus,Infantry attacks +33% faster starting in Feudal Age,,
-180,Japanese,Civ Bonus,Cavalry Archers +2 attack vs. Ranged Soldiers (except Skirmishers),,
-181,Japanese,Civ Bonus,Fishing Ships work +5/10/15/20% faster in Dark/Feudal/Castle/Imperial Age; +100% HP,,
-182,Japanese,Unique Tech,Yasama (Watch Tower-line fires additional arrows),,
-183,Japanese,Unique Tech,Kataparuto (Trebuchets attack and pack/unpack faster),,
-184,Japanese,Team Bonus,Galley-line +4 line of sight,,
-185,Jurchens,Civ Bonus,Meat of hunted and livestock animals doesn't decay,,
-186,Jurchens,Civ Bonus,Mounted Units and Fire Lancers attack +25% faster starting in Feudal Age,,
-187,Jurchens,Civ Bonus,Siege Engineers available in Castle Age,,
-188,Jurchens,Civ Bonus,Siege and Fortification upgrades cost -75% wood and research +100% faster,,
-189,Jurchens,Civ Bonus,Units receive -50% friendly fire damage,,
-190,Jurchens,Unique Tech,Fortified Bastions (Fortifications regenerate 500 HP per minute),,
-191,Jurchens,Unique Tech,"Thunderclap Bombs (Rocket Carts, Grenadiers and Lou Chuans detonate when defeated; projectiles produce additional explosions)",,
-192,Jurchens,Team Bonus,Gunpowder Units +2 line of sight,,
-193,Khitans,Civ Bonus,Pastures replace Farms,,
-194,Khitans,Civ Bonus,Melee attack upgrade effects are doubled,,
-195,Khitans,Civ Bonus,"Skirmishers, Spearman-, and Scout Cavalry-line train and upgrade +15% faster",,
-196,Khitans,Civ Bonus,Heavy Cavalry Archer upgrade available in Castle Age and costs -50%,,
-197,Khitans,Unique Tech,Lamellar Armor (Infantry and Skirmishers reflect 25% melee damage back to the attacker),,
-198,Khitans,Unique Tech,Ordo Cavalry (Cavalry regenerates HP in combat),,
-199,Khitans,Team Bonus,Infantry +2 attack vs. Ranged Soldiers,,
-200,Khmer,Civ Bonus,No buildings required to advance to the next Age or to unlock other buildings,,
-201,Khmer,Civ Bonus,Farmers don't require Mills or Town Centers to drop off food,,
-202,Khmer,Civ Bonus,Villagers can garrison in Houses,,
-203,Khmer,Civ Bonus,Battle Elephants move +10% faster,,
-204,Khmer,Unique Tech,Tusk Swords (Battle Elephants +3 attack),,
-205,Khmer,Unique Tech,Double Crossbow (Ballista Elephants and Scorpions fire an additional projectile),,
-206,Khmer,Team Bonus,Scorpions +1 range,,
-207,Koreans,Civ Bonus,Stone miners work +20% faster,,
-208,Koreans,Civ Bonus,Ranged Soldiers and Infantry cost -50% wood,,
-209,Koreans,Civ Bonus,Archer armor and tower upgrades free (Bombard Tower requires Chemistry),,
-210,Koreans,Civ Bonus,Warships cost -20% wood,,
-211,Koreans,Unique Tech,Eupseong (Watch Tower-line +2 range),,
-212,Koreans,Unique Tech,"Shinkichon (Rocket Carts and Turtle Ships +1 range, fire additional projectiles)",,
-213,Koreans,Team Bonus,Villagers +3 line of sight,,
-214,Lithuanians,Civ Bonus,Each Town Center provides +100 food,,
-215,Lithuanians,Civ Bonus,Spearman-line and Skirmisher-line move +10% faster,,
-216,Lithuanians,Civ Bonus,Each garrisoned Relic provides +1 attack to Knight-line and Leitis (maximum +4),,
-217,Lithuanians,Unique Tech,Hill Forts (Town Centers +3 range),,
-218,Lithuanians,Unique Tech,Tower Shields (Spearman-line and Skirmishers +2 pierce armor),,
-219,Lithuanians,Team Bonus,Monasteries work +20% faster,,
-220,Magyars,Civ Bonus,Villagers defeat wolves with one strike,,
-221,Magyars,Civ Bonus,Scout Cavalry-line costs -15%,,
-222,Magyars,Civ Bonus,Melee attack upgrades free,,
-223,Magyars,Unique Tech,Corvinian Army (Magyar Huszar gold cost is replaced by additional food cost),,
-224,Magyars,Unique Tech,"Recurve Bow (Mounted Archers +1 attack, +1 range)",,
-225,Magyars,Team Bonus,Mounted Archers train +25% faster,,
-226,Malay,Civ Bonus,Advancing to the next Age is +66% faster,,
-227,Malay,Civ Bonus,Infantry armor upgrades free,,
-228,Malay,Civ Bonus,Battle Elephants cost -25/35% in Castle/Imperial Age,,
-229,Malay,Civ Bonus,Fish Traps cost -33% and provide +200% food,,
-230,Malay,Unique Tech,Thalassocracy (Docks are upgraded to Harbors),,
-231,Malay,Unique Tech,Forced Levy (Militia-line gold cost is replaced by additional food cost),,
-232,Malay,Team Bonus,Docks +6 line of sight,,
-233,Malians,Civ Bonus,Buildings cost -15% wood,,
-234,Malians,Civ Bonus,Villagers drop off +10% more gold,,
-235,Malians,Civ Bonus,Barracks Units +1/+2/+3 pierce armor in Feudal/,,
-236,Malians,Civ Bonus,Castle/Imperial Age,,
-237,Malians,Unique Tech,Tigui (Town Centers fire arrows without garrison),,
-238,Malians,Unique Tech,Farimba (Cavalry +5 attack),,
-239,Malians,Team Bonus,Universities work +80% faster,,
-240,Mapuche,Civ Bonus,Foragers drop off +25% food,,
-241,Mapuche,Civ Bonus,Settlements can train Spearman-line and Skirmishers,,
-242,Mapuche,Civ Bonus,"Infantry, Slingers and Skirmishers +5/10/15 HP in Feudal/Castle/Imperial Age",,
-243,Mapuche,Civ Bonus,Mounted Units generate +3 gold when defeating military units,,
-244,Mapuche,Civ Bonus,Enemy Castles are revealed on the map,,
-245,Mapuche,Unique Tech,"Malon (Bolas Riders, Slingers, and Skirmishers deal pass through damage)",,
-246,Mapuche,Team Bonus,Spearman-line and Skirmishers +2 line of sight,,
-247,Mayans,Civ Bonus,"Start with +1 Villager, but -50 food",,
-248,Mayans,Civ Bonus,Resources last +15% longer,,
-249,Mayans,Civ Bonus,Foot Archers cost -10/20/30% in Feudal/Castle/Imperial Age,,
-250,Mayans,Unique Tech,Hul'che Javelineers (Skirmishers fire an additional projectile),,
-251,Mayans,Unique Tech,Holcans (Eagle Warriors +40 HP),,
-252,Mayans,Team Bonus,Walls cost -50%,,
-253,Mongols,Civ Bonus,Hunters work +40% faster,,
-254,Mongols,Civ Bonus,Cavalry Archers attack +25% faster,,
-255,Mongols,Civ Bonus,Scout Cavalry-line and Steppe Lancers +20/30% HP in Castle/Imperial Age,,
-256,Mongols,Unique Tech,Nomads (Lost Houses do not decrease population space),,
-257,Mongols,Unique Tech,Drill (Siege Workshop Units move +50% faster),,
-258,Mongols,Team Bonus,Scout Cavalry-line +2 line of sight,,
-259,Muisca,Civ Bonus,Advancing to the next Age costs -50% gold,,
-260,Muisca,Civ Bonus,Settlements cost -33% and heal nearby units,,
-261,Muisca,Civ Bonus,Champi Warriors and Archery Range Units +1/2/3 melee armor in Feudal/Castle/Imperial Age,,
-262,Muisca,Civ Bonus,Monks regain faith +50% faster,,
-263,Muisca,Civ Bonus,"Caravan, Guilds free",,
-264,Muisca,Unique Tech,Herbalism (Archer-line and Champi Warriors move +15% faster),,
-265,Muisca,Unique Tech,Huaracas (Slingers +1 range; train +50% faster),,
-266,Muisca,Team Bonus,Natural gold sources last +15% longer,,
-267,Persians,Civ Bonus,Start with +50 wood and +50 food,,
-268,Persians,Civ Bonus,Town Centers and Docks +100% HP and work +5/10/15/20% faster in Dark/Feudal/Castle/Imperial Age,,
-269,Persians,Civ Bonus,Parthian Tactics available in Castle Age,,
-270,Persians,Civ Bonus,Can build Caravanserai in Imperial Age,,
-271,Persians,Unique Tech,Kamandaran (Archer-line gold cost replaced by additional wood cost),,
-272,Persians,Unique Tech,"Citadels (Castles +4 attack, +3 vs. Rams, +3 vs. Infantry and receive -25% bonus damage)",,
-273,Persians,Team Bonus,Knight-line +2 attack vs. Ranged Soldiers,,
-274,Poles,Civ Bonus,Folwark replaces Mill,,
-275,Poles,Civ Bonus,Villagers regenerate 10/15/20 HP in Feudal/Castle/Imperial Age,,
-276,Poles,Civ Bonus,Stone Miners generate gold in addition to stone,,
-277,Poles,Civ Bonus,Bloodlines and Scout Cavalry-line upgrades cost -50% food,,
-278,Poles,Unique Tech,Szlachta Privileges (Knight-line costs -60% gold),,
-279,Poles,Unique Tech,Lechitic Legacy (Scout Cavalry-line deals trample damage),,
-280,Poles,Team Bonus,Scout Cavalry-line +1 attack vs. Ranged Soldiers,,
-281,Portuguese,Civ Bonus,Foragers generate wood in addition to food,,
-282,Portuguese,Civ Bonus,All units cost -20% gold,,
-283,Portuguese,Civ Bonus,Can build Feitoria in Imperial Age,,
-284,Portuguese,Civ Bonus,Ships +10/15/20% HP in Feudal/Castle/Imperial Age,,
-285,Portuguese,Unique Tech,Circumnavigation (Sets the entire map to explored; Ships train +33% faster),,
-286,Portuguese,Unique Tech,Arquebus (Gunpowder Units fire more accurately at moving targets),,
-287,Portuguese,Team Bonus,Technologies research +25% faster,,
-288,Romans,Civ Bonus,"Villagers gather, build, and repair +5% faster",,
-289,Romans,Civ Bonus,Infantry armor upgrade effects are doubled,,
-290,Romans,Civ Bonus,Scorpions cost -50% gold,,
-291,Romans,Civ Bonus,Galley-line and Dromons +1 melee/+1 pierce armor,,
-292,Romans,Unique Tech,Ballistas (Scorpions attack +33% faster; Galley-line +2 attack),,
-293,Romans,Unique Tech,"Comitatenses (Militia-line, Knight-line, and Centurions train +50% faster and receive a charge attack)",,
-294,Romans,Team Bonus,Scorpions minimum range reduced,,
-295,Saracens,Civ Bonus,Market trading fee only 5%; Markets cost -100 wood,,
-296,Saracens,Civ Bonus,Camel Units +25% HP,,
-297,Saracens,Civ Bonus,Galley-line attacks +25% faster,,
-298,Saracens,Civ Bonus,"Transport Ships +100% HP, +20 carry capacity",,
-299,Saracens,Unique Tech,Bimaristan (Monks passively heal multiple nearby units),,
-300,Saracens,Unique Tech,Counterweights (Trebuchets and Mangonel-line +15% attack),,
-301,Saracens,Team Bonus,Foot Archers and Skirmishers +2 attack vs. buildings,,
-302,Saxons,Civ Bonus,"Mills, Lumber- and Mining Camps provide +35 food and +10 stone when built",,
-303,Saxons,Civ Bonus,Foot Soldiers cost -5% per Town Center or Castle controlled (maximum -20%),,
-304,Saxons,Civ Bonus,Towers and Castles fire +100% base arrows starting in Castle Age,,
-305,Saxons,Civ Bonus,Longships and Catapult Galleons +20% HP,,
-306,Saxons,Unique Tech,Clerical Recruitment (Monks +1 conversion range; train +33% faster),,
-307,Saxons,Unique Tech,Shield Wall (Infantry gain additional armor when massed),,
-308,Saxons,Team Bonus,Repairers work +25% faster,,
-309,Shu,Civ Bonus,Lumberjacks generate food in addition to wood,,
-310,Shu,Civ Bonus,Archery Unit technologies at the Archery Range and Blacksmith cost -25%,,
-311,Shu,Civ Bonus,Siege Weapons and Siege Warships move +10/15% faster in Castle/Imperial Age,,
-312,Shu,Unique Tech,Coiled Serpent Array (Spearman-line and White Feather Guards gain additional HP when near each other),,
-313,Shu,Unique Tech,"Bolt Magazine (Archer-line, War Chariots and Lou Chuans fire additional projectiles)",,
-314,Shu,Team Bonus,Foot Archers +2 line of sight,,
-315,Sicilians,Civ Bonus,Start with +100 stone,,
-316,Sicilians,Civ Bonus,Farm upgrades provide +125% additional food,,
-317,Sicilians,Civ Bonus,Soldiers receive -40% bonus damage,,
-318,Sicilians,Civ Bonus,"Can build Donjon in Dark Age, replaces Watch Tower-line",,
-319,Sicilians,Civ Bonus,Fortifications built +50% faster; Town Centers built +100% faster,,
-320,Sicilians,Unique Tech,First Crusade (Up to 5 Town Centers spawn 5 Serjeants each; units more resistant to conversion),,
-321,Sicilians,Unique Tech,Hauberk (Knight-line +1 melee/+2 pierce armor),,
-322,Sicilians,Team Bonus,Transport Ships +5 line of sight and cost -50%,,
-323,Slavs,Civ Bonus,Farmers work +15% faster,,
-324,Slavs,Civ Bonus,"Arson, Gambesons free",,
-325,Slavs,Civ Bonus,Siege Workshop Units cost -15%,,
-326,Slavs,Civ Bonus,Monks move +20% faster,,
-327,Slavs,Unique Tech,Detinets (Replaces 40% of Castle and Watch Tower-line stone cost with additional wood cost),,
-328,Slavs,Unique Tech,Druzhina (Infantry deals trample damage),,
-329,Slavs,Team Bonus,Military buildings (except Castles) provide +5 population space,,
-330,Spanish,Civ Bonus,Builders work +30% faster,,
-331,Spanish,Civ Bonus,Receive +20 gold for each technology researched,,
-332,Spanish,Civ Bonus,Blacksmith upgrades cost no gold,,
-333,Spanish,Civ Bonus,Gunpowder Units attack +18% faster,,
-334,Spanish,Civ Bonus,Cannon Galleons fire more accurately at moving targets,,
-335,Spanish,Unique Tech,Inquisition (Monks and Missionaries convert faster; Missionaries +1 range),,
-336,Spanish,Unique Tech,"Supremacy (Villagers +40 HP, +6 attack, +2 melee/+2 pierce armor)",,
-337,Spanish,Team Bonus,Trade Units generate +25% gold,,
-338,Tatars,Civ Bonus,Livestock animals last +50% longer,,
-339,Tatars,Civ Bonus,Units deal +25% damage when fighting from higher elevation,,
-340,Tatars,Civ Bonus,New Town Centers spawn 2 Sheep starting in Castle Age,,
-341,Tatars,Civ Bonus,"Thumb Ring, Parthian Tactics free",,
-342,Tatars,Unique Tech,"Silk Armor (Scout Cavalry-line, Steppe Lancers and Cavalry Archers +1 melee/+1 pierce armor)",,
-343,Tatars,Unique Tech,Timurid Siegecraft (Trebuchets +2 range),,
-344,Tatars,Team Bonus,Mounted Archers +2 line of sight,,
-345,Teutons,Civ Bonus,Farms cost -40%,,
-346,Teutons,Civ Bonus,Town Centers +10 garrison capacity; Towers +5 garrison capacity,,
-347,Teutons,Civ Bonus,Infantry and Mounted Units +1/+2 melee armor in Castle/Imperial Age,,
-348,Teutons,Civ Bonus,Monks +100% healing range,,
-349,Teutons,Civ Bonus,"Murder Holes, Herbal Medicine free",,
-350,Teutons,Unique Tech,Ironclad (Siege Weapons +4 melee armor),,
-351,Teutons,Unique Tech,"Crenellations (Castles +3 range, garrisoned Infantry fires arrows)",,
-352,Teutons,Team Bonus,Units more resistant to conversion,,
-353,Tupi,Civ Bonus,Start with +25 of each resource,,
-354,Tupi,Civ Bonus,Villagers can garrison in Settlements,,
-355,Tupi,Civ Bonus,Fallen units return 15% of their cost,,
-356,Tupi,Civ Bonus,Archery Range and Barracks upgrades cost -50% food,,
-357,Tupi,Unique Tech,Caciques (Champi Warriors and Slingers attack +25% faster),,
-358,Tupi,Unique Tech,Curare (Foot Archers and Fortifications deal poison damage),,
-359,Tupi,Team Bonus,Towers and Castles provide +10 population space,,
-360,Turks,Civ Bonus,Gold miners work +25% faster,,
-361,Turks,Civ Bonus,Scout Cavalry-line +1 pierce armor and upgrades free,,
-362,Turks,Civ Bonus,Chemistry free; Gunpowder technologies costs -50%,,
-363,Turks,Civ Bonus,Gunpowder Units +25% HP,,
-364,Turks,Unique Tech,Sipahi (Mounted Archers +20 HP),,
-365,Turks,Unique Tech,"Artillery (Bombard Towers, Bombard Cannons, Cannon Galleons +2 range)",,
-366,Turks,Team Bonus,Gunpowder Units train +25% faster,,
-367,Varangians,Civ Bonus,"Shepherding, fishing, and hunting also generate gold",,
-368,Varangians,Civ Bonus,Bloodlines and Caravan effects +50%,,
-369,Varangians,Civ Bonus,Varangian Guards attack +25% faster and generate +50% gold,,
-370,Varangians,Civ Bonus,Longships and Catapult Galleons attack +15% faster,,
-371,Varangians,Unique Tech,Vendel Legacy (Knight-line deals trample damage),,
-372,Varangians,Unique Tech,Gothikon (Varangian Guards throw axes periodically),,
-373,Varangians,Team Bonus,Knight-line +1 attack vs. Infantry,,
-374,Vietnamese,Civ Bonus,Enemy Town Centers are revealed at the start of the game,,
-375,Vietnamese,Civ Bonus,Economic upgrades cost no wood and research +100% faster,,
-376,Vietnamese,Civ Bonus,Foot Archers and Skirmishers +20% HP,,
-377,Vietnamese,Civ Bonus,Conscription free,,
-378,Vietnamese,Unique Tech,Chatras (Battle Elephants +100 HP),,
-379,Vietnamese,Unique Tech,Paper Money (Lumberjacks slowly generate gold in addition to wood),,
-380,Vietnamese,Team Bonus,Imperial Skirmisher upgrade available in Imperial Age,,
-381,Vikings,Civ Bonus,"Wheelbarrow, Hand Cart free",,
-382,Vikings,Civ Bonus,Infantry +20% HP starting in Feudal Age,,
-383,Vikings,Civ Bonus,Warships cost -10/15/20% in Feudal/Castle/Imperial Age,,
-384,Vikings,Unique Tech,"Chieftains (Infantry +5 attack vs. Cavalry, +4 vs. Camel Units)",,
-385,Vikings,Unique Tech,Bogsveigar (Archer-line and Longships +1 attack),,
-386,Vikings,Team Bonus,Docks cost -15%,,
-387,Wei,Civ Bonus,Receive one free Villager for each economic upgrade researched,,
-388,Wei,Civ Bonus,Hei Guang Cavalry and Xianbei Raider +20/30% HP in Castle/Imperial Age,,
-389,Wei,Civ Bonus,Traction Trebuchets and Lou Chuans cost -25%,,
-390,Wei,Unique Tech,Tuntian (Soldiers passively produce food),,
-391,Wei,Unique Tech,Ming Guang Armor (Mounted Units +4 melee armor),,
-392,Wei,Team Bonus,Cavalry +2 attack vs. Siege Weapons,,
-393,Wu,Civ Bonus,Military production buildings and Docks provide +55 food when built,,
-394,Wu,Civ Bonus,Infantry regenerates 10/15/30 HP per minute in Feudal/Castle/Imperial Age,,
-395,Wu,Civ Bonus,Jian Swordsmen and Hei Guang Cavalry +2 attack in Imperial Age,,
-396,Wu,Civ Bonus,"Careening, Dry Dock free",,
-397,Wu,Unique Tech,Red Cliffs Tactics (Demolition Ships and Fire Archers deal fire damage to ships and buildings),,
-398,Wu,Unique Tech,Sitting Tiger (Traction Trebuchets and Lou Chuan trebuchet weapons fire additional projectiles),,
-399,Wu,Team Bonus,Houses built +100% faster,,
+﻿bonus_id,civ,type,text,line_affected,category,manually_fixed
+1,Armenians,Civ Bonus,Mule Carts cost -25%,Villagers/Eco,Eco,0
+2,Armenians,Civ Bonus,Mule Cart technology effects +40%,Villagers/Eco,Eco,0
+3,Armenians,Civ Bonus,Spearman- and Militia-line upgrades (except Man-at-Arms) available one age earlier,Infantry,Military,0
+4,Armenians,Civ Bonus,First Fortified Church receives a free Relic,Monks,Military,0
+5,Armenians,Civ Bonus,Galley-line and Dromons fire an additional projectile,Navy,Military,0
+6,Armenians,Unique Tech,Cilician Fleet (Demolition Ships +20% blast radius; Galley-line and Dromons +1 range),Navy,Military,0
+7,Armenians,Unique Tech,Fereters (Infantry (except Spearman-line) +30 HP; Warrior Priests heal +100% faster),Infantry,Military,0
+8,Armenians,Team Bonus,Infantry +2 line of sight,Infantry,Military,0
+9,Aztecs,Civ Bonus,Start with +50 gold,Gold,Eco,0
+10,Aztecs,Civ Bonus,Villagers carry +3,Villagers/Eco,Eco,0
+11,Aztecs,Civ Bonus,Military Units train +15% faster,Military (general),Military,0
+12,Aztecs,Civ Bonus,Monks gain +5 HP for each researched Monastery technology,Monks,Military,0
+13,Aztecs,Unique Tech,"Atlatl (Skirmishers +1 attack, +1 range)",Archery,Military,0
+14,Aztecs,Unique Tech,Garland Wars (Infantry +4 attack),Infantry,Military,0
+15,Aztecs,Team Bonus,Relics generate +33% gold,Monks,Military,0
+16,Bengalis,Civ Bonus,Town Centers spawn 2 Villagers when the next Age is reached,Villagers/Eco,Eco,0
+17,Bengalis,Civ Bonus,Cavalry +2 attack vs. Skirmishers,Cavalry,Military,1
+18,Bengalis,Civ Bonus,Elephant Units receive -25% bonus damage and are more resistant to conversion,Elephants,Military,0
+19,Bengalis,Civ Bonus,Monks +3 melee/+3 pierce armor,Monks,Military,0
+20,Bengalis,Civ Bonus,Ships regenerate 15 HP per minute,Navy,Military,0
+21,Bengalis,Unique Tech,Paiks (Rathas and Elephant Units attack +20% faster),Elephants,Military,0
+22,Bengalis,Unique Tech,Mahayana (Villagers and Monks take -10% population space),Monks,Military,0
+23,Bengalis,Team Bonus,Trade Units generate +10% food in addition to gold,Trade,Eco,0
+24,Berbers,Civ Bonus,"Villagers move +5% faster in Dark Age, +10% faster starting in Feudal Age",Villagers/Eco,Eco,0
+25,Berbers,Civ Bonus,Stable Units cost -15/20% in Castle/Imperial Age,Cavalry,Military,0
+26,Berbers,Civ Bonus,Ships move +10% faster,Navy,Military,0
+27,Berbers,Unique Tech,Kasbah (Team Castles work +25% faster),Defence,Military,0
+28,Berbers,Unique Tech,Maghrebi Camels (Camel Units regenerate 15 HP per minute),Cavalry,Military,0
+29,Berbers,Team Bonus,Genitour available at the Archery Range starting in Castle Age,Archery,Military,0
+30,Bohemians,Civ Bonus,Mining Camp technologies free,Gold,Eco,0
+31,Bohemians,Civ Bonus,Blacksmiths and Universities cost -100 wood,Villagers/Eco,Eco,1
+32,Bohemians,Civ Bonus,Spearman-line deals +25% bonus damage,Infantry,Military,0
+33,Bohemians,Civ Bonus,Fervor and Sanctity affect Villagers,Villagers/Eco,Eco,0
+34,Bohemians,Civ Bonus,Chemistry and Hand Cannoneer available in Castle Age,Gunpowder,Military,0
+35,Bohemians,Unique Tech,Wagenburg Tactics (Gunpowder Units move +10% faster),Gunpowder,Military,0
+36,Bohemians,Unique Tech,Hussite Reforms (Monks and Monastery technologies gold cost is replaced by food cost),Monks,Military,0
+37,Bohemians,Team Bonus,Markets work +80% faster,Trade,Eco,0
+38,Britons,Civ Bonus,Shepherds work +25% faster,Food,Eco,0
+39,Britons,Civ Bonus,Town Centers cost -50% wood starting in Castle Age,Wood,Eco,0
+40,Britons,Civ Bonus,Foot Archers +1/+2 range in Castle/Imperial Age,Archery,Military,0
+41,Britons,Unique Tech,Yeomen (Foot Archers and Skirmisher-line +1 range; Watch Tower-line +2 attack),Archery,Military,0
+42,Britons,Unique Tech,Warwolf (Trebuchets deal blast damage and are more accurate),Siege,Military,0
+43,Britons,Team Bonus,Archery Ranges work +10% faster,Archery,Military,0
+44,Bulgarians,Civ Bonus,Militia-line upgrades free,Infantry,Military,0
+45,Bulgarians,Civ Bonus,Blacksmith and Siege Workshop technologies cost -50% food,Military (general),Military,1
+46,Bulgarians,Civ Bonus,Town Centers cost -50% stone,Stone,Eco,0
+47,Bulgarians,Civ Bonus,Can build Krepost in Castle Age,Defence,Military,0
+48,Bulgarians,Unique Tech,Stirrups (Cavalry attacks +33% faster),Cavalry,Military,0
+49,Bulgarians,Unique Tech,Bagains (Militia-line +5 melee armor),Infantry,Military,0
+50,Bulgarians,Team Bonus,Blacksmiths work +80% faster,Military (general),Military,0
+51,Burgundians,Civ Bonus,Economic upgrades available one age earlier and cost -40% food,Villagers/Eco,Eco,0
+52,Burgundians,Civ Bonus,Stable technologies cost -50%,Cavalry,Military,0
+53,Burgundians,Civ Bonus,Cavalier upgrade available in Castle Age,Cavalry,Military,0
+54,Burgundians,Civ Bonus,Gunpowder Units +25% attack,Gunpowder,Military,0
+55,Burgundians,Unique Tech,Burgundian Vineyards (Farmers slowly generate gold in addition to food),Food,Eco,0
+56,Burgundians,Unique Tech,Flemish Revolution (All existing Villagers are transformed to Flemish Militia),Infantry,Military,0
+57,Burgundians,Team Bonus,Relics generate food in addition to gold,Monks,Military,0
+58,Burmese,Civ Bonus,Lumber Camp technologies free,Wood,Eco,0
+59,Burmese,Civ Bonus,Infantry +1/+2/+3 attack in Feudal/Castle/Imperial Age,Infantry,Military,0
+60,Burmese,Civ Bonus,Battle Elephants +1 melee/+1 pierce armor,Elephants,Military,0
+61,Burmese,Civ Bonus,Monastery technologies cost -50%,Monks,Military,0
+62,Burmese,Unique Tech,Manipur Cavalry (Cavalry +4 attack vs. Ranged Soldiers),Cavalry,Military,0
+63,Burmese,Unique Tech,Howdah (Battle Elephants +1 melee/+1 pierce armor),Elephants,Military,0
+64,Burmese,Team Bonus,Relics visible on the map at the start of the game,Monks,Military,0
+65,Byzantines,Civ Bonus,Buildings +10/20/30/40% HP in Dark/Feudal/Castle/Imperial Age,Defence,Military,0
+66,Byzantines,Civ Bonus,"Camel Riders, Skirmishers and Spearman-line cost -25%",Military (general),Military,1
+67,Byzantines,Civ Bonus,"Town Watch, Town Patrol free",Villagers/Eco,Eco,0
+68,Byzantines,Civ Bonus,Advancing to Imperial Age costs -33%,Villagers/Eco,Eco,0
+69,Byzantines,Civ Bonus,Fire Ships and Dromons attack +25% faster,Navy,Military,0
+70,Byzantines,Unique Tech,Greek Fire (Fire Ships +1 range; Dromons and Bombard Towers increased blast radius),Navy,Military,0
+71,Byzantines,Unique Tech,Logistica (Cataphracts and Varangian Guards deal trample damage),Cavalry,Military,0
+72,Byzantines,Team Bonus,Monks heal +100% faster,Monks,Military,0
+73,Celts,Civ Bonus,Lumberjacks work +15% faster,Wood,Eco,0
+74,Celts,Civ Bonus,Livestock animals within Celt unit line of sight cannot be stolen,Food,Eco,0
+75,Celts,Civ Bonus,Infantry moves +5/10/15/20% faster in Dark/Feudal/Castle/Imperial Age,Infantry,Military,0
+76,Celts,Civ Bonus,Siege Weapons attack +25% faster,Siege,Military,0
+77,Celts,Unique Tech,Stronghold (Castles and Watch Tower-line attack +33% faster; Castles heal allied Infantry in a 7 tile radius),Defence,Military,1
+78,Celts,Unique Tech,Furor Celtica (Siege Weapons +40% HP),Siege,Military,0
+79,Celts,Team Bonus,Siege Workshops work +20% faster,Siege,Military,0
+80,Chinese,Civ Bonus,"Start with +3 Villagers, but -50 wood and -200 food",Villagers/Eco,Eco,1
+81,Chinese,Civ Bonus,Technologies cost -5/10/15% in Feudal/Castle/Imperial Age,Villagers/Eco,Eco,0
+82,Chinese,Civ Bonus,Town Centers +7 line of sight and provide +15 population space,Villagers/Eco,Eco,0
+83,Chinese,Civ Bonus,Fire Lancers and Fire Ships move +5/10% faster in Castle/Imperial Age,Gunpowder,Military,0
+84,Chinese,Unique Tech,"Great Wall (Walls, Watch Tower-line and Bombard Towers +30% HP)",Defence,Military,0
+85,Chinese,Unique Tech,"Rocketry (Scorpions, Rocket Carts and Lou Chuans +25% attack; Lou Chuans fire rockets)",Gunpowder,Military,0
+86,Chinese,Team Bonus,Farms +10% food,Food,Eco,0
+87,Cumans,Civ Bonus,One additional Town Center can be built in Feudal Age,Villagers/Eco,Eco,0
+88,Cumans,Civ Bonus,Mounted Units move +5/10/15% faster in Feudal/Castle/Imperial Age,Cavalry,Military,0
+89,Cumans,Civ Bonus,Archery Ranges and Stables cost -75 wood,Military (general),Military,1
+90,Cumans,Civ Bonus,Siege Workshop and Battering Ram available in Feudal Age; Capped Ram available in Castle Age,Siege,Military,0
+91,Cumans,Unique Tech,"Steppe Husbandry (Scout Cavalry-line, Steppe Lancers and Cavalry Archers train +100% faster)",Cavalry,Military,1
+92,Cumans,Unique Tech,Cuman Mercenaries (All team members can train 5 free Elite Kipchaks per Castle),Cavalry Archer,Military,1
+93,Cumans,Team Bonus,Palisade Walls +33% HP,Defence,Military,0
+94,Danes,Civ Bonus,Fishing Ships and Villagers drop off +5% food,Food,Eco,0
+95,Danes,Civ Bonus,Loot 25% of the resource cost of each destroyed building,Military (general),Military,0
+96,Danes,Civ Bonus,Barracks and Siege Workshop upgrades cost -66% gold,Military (general),Military,1
+97,Danes,Civ Bonus,Varangian Guards and Longships move +10% faster,Navy,Military,0
+98,Danes,Unique Tech,Hamask (Infantry deal more damage as they lose HP),Infantry,Military,0
+99,Danes,Unique Tech,Northmen's Fury (Mangonel-line and Catapult Galleons +1 range; Siege Weapons and Siege Warships +40% attack vs buildings),Siege,Military,0
+100,Danes,Team Bonus,Siege Weapons +2 line of sight,Siege,Military,0
+101,Dravidians,Civ Bonus,Fishermen and Fishing Ships carry +15,Food,Eco,0
+102,Dravidians,Civ Bonus,Receive +200 wood when advancing to the next Age,Wood,Eco,0
+103,Dravidians,Civ Bonus,Skirmishers and Elephant Archers attack +25% faster,Archery,Military,1
+104,Dravidians,Civ Bonus,Barracks technologies cost -50%,Infantry,Military,0
+105,Dravidians,Civ Bonus,Siege Weapons cost -33% wood,Siege,Military,0
+106,Dravidians,Unique Tech,Medical Corps (Elephant Units regenerate 30 HP per minute),Elephants,Military,0
+107,Dravidians,Unique Tech,Wootz Steel (Infantry and Cavalry attacks ignore armor),Military (general),Military,1
+108,Dravidians,Team Bonus,Docks provide +5 population space,Villagers/Eco,Eco,1
+109,Ethiopians,Civ Bonus,Receive +100 gold and +100 food when advancing to the next Age,Villagers/Eco,Eco,1
+110,Ethiopians,Civ Bonus,Foot Archers attack +18% faster,Archery,Military,0
+111,Ethiopians,Civ Bonus,Pikeman upgrade free,Infantry,Military,0
+112,Ethiopians,Unique Tech,Royal Heirs (Shotel Warriors and Camel Riders receive -3 damage from Mounted Units),Cavalry,Military,0
+113,Ethiopians,Unique Tech,Torsion Engines (Siege Workshop Units' blast radius increased),Siege,Military,0
+114,Ethiopians,Team Bonus,Outposts +3 line of sight and cost no stone,Defence,Military,1
+115,Franks,Civ Bonus,Foragers work +15% faster,Food,Eco,0
+116,Franks,Civ Bonus,Mill technologies free,Food,Eco,0
+117,Franks,Civ Bonus,Mounted Units +20% HP starting in Feudal Age,Cavalry,Military,0
+118,Franks,Civ Bonus,Castles cost -15/25% in Castle/Imperial Age,Defence,Military,0
+119,Franks,Unique Tech,Ordonnance Companies (Mounted Crossbowmen cost -40% gold),Cavalry Archer,Military,1
+120,Franks,Unique Tech,Chivalry (Stables work +40% faster),Cavalry,Military,0
+121,Franks,Team Bonus,Knight-line +2 line of sight,Cavalry,Military,0
+122,Georgians,Civ Bonus,Start with a Mule Cart,Villagers/Eco,Eco,0
+123,Georgians,Civ Bonus,Units and buildings receive -15% damage when located on higher elevation,Military (general),Military,0
+124,Georgians,Civ Bonus,Mounted Units regenerate 2/8/14 HP per minute in Feudal/Castle/Imperial Age,Cavalry,Military,0
+125,Georgians,Civ Bonus,Fortified Churches provide Villagers in a 9 tiles radius with +10% work rate,Villagers/Eco,Eco,1
+126,Georgians,Unique Tech,Svan Towers (Fortifications +2 attack; Watch Tower-line deals pass through damage),Defence,Military,0
+127,Georgians,Unique Tech,Aznauri Cavalry (Mounted Units take -20% population space),Cavalry,Military,0
+128,Georgians,Team Bonus,Building repairs cost -25%,Villagers/Eco,Eco,0
+129,Goths,Civ Bonus,Loom is researched instantly,Villagers/Eco,Eco,0
+130,Goths,Civ Bonus,Hunters carry +15; hunted animals last +20% longer,Food,Eco,0
+131,Goths,Civ Bonus,Infantry costs -15/20/25/30% in Dark/Feudal/Castle/Imperial Age,Infantry,Military,0
+132,Goths,Civ Bonus,Infantry +1/+2/+3 attack vs. buildings in Feudal/Castle/Imperial Age,Infantry,Military,0
+133,Goths,Civ Bonus,+10 population space in Imperial Age,Villagers/Eco,Eco,0
+134,Goths,Unique Tech,Anarchy (Huskarls can be trained at Barracks),Infantry,Military,0
+135,Goths,Unique Tech,Perfusion (Barracks work +100% faster),Infantry,Military,0
+136,Goths,Team Bonus,Barracks work +20% faster,Infantry,Military,0
+137,Gurjaras,Civ Bonus,Start with 2 Forage Bushes,Food,Eco,0
+138,Gurjaras,Civ Bonus,Can garrison livestock in Mills to passively produce food,Food,Eco,0
+139,Gurjaras,Civ Bonus,Mounted Units deal +20/30/40% bonus damage in Feudal/Castle/Imperial Age,Cavalry,Military,0
+140,Gurjaras,Unique Tech,Kshatriyas (Military Units cost -25% food),Military (general),Military,0
+141,Gurjaras,Unique Tech,Frontier Guards (Camel Riders and Elephant Archers +4 melee armor),Elephants,Military,0
+142,Gurjaras,Team Bonus,Camel and Elephant Units train +25% faster,Elephants,Military,0
+143,Hindustanis,Civ Bonus,Villagers cost -8/13/18/23% in Dark/Feudal/Castle/Imperial Age,Villagers/Eco,Eco,0
+144,Hindustanis,Civ Bonus,Camel Riders attack +20% faster,Cavalry,Military,0
+145,Hindustanis,Civ Bonus,Gunpowder Units +1 melee/+1 pierce armor,Gunpowder,Military,0
+146,Hindustanis,Civ Bonus,Can build Caravanserai in Imperial Age,Trade,Eco,0
+147,Hindustanis,Unique Tech,Grand Trunk Road (All gold income +10% faster; Market trading fee reduced to 10%),Trade,Eco,0
+148,Hindustanis,Unique Tech,Shatagni (Hand Cannoneers +2 range),Gunpowder,Military,0
+149,Hindustanis,Team Bonus,Scout Cavalry-line and Camel Units +2 attack vs. buildings,Cavalry,Military,0
+150,Huns,Civ Bonus,"Do not need houses, but start with -100 wood",Villagers/Eco,Eco,1
+151,Huns,Civ Bonus,Cavalry Archers cost -10/20% in Castle/Imperial Age,Cavalry Archer,Military,0
+152,Huns,Civ Bonus,Trebuchets fire more accurately at units and small targets,Siege,Military,0
+153,Huns,Civ Bonus,"On Nomadic maps, the first Town Center spawns a scouting Horse",Villagers/Eco,Eco,1
+154,Huns,Unique Tech,Marauders (Tarkans can be trained at Stables),Cavalry,Military,0
+155,Huns,Unique Tech,Atheism (Enemy Relics generate -50% resources; Wonder and Relic victory takes +100 years),Monks,Military,0
+156,Huns,Team Bonus,Stables work +20% faster,Cavalry,Military,0
+157,Incas,Civ Bonus,Houses and Settlements provide +5 population space,Villagers/Eco,Eco,0
+158,Incas,Civ Bonus,Buildings cost -15% stone,Stone,Eco,0
+159,Incas,Civ Bonus,Military Units cost -15/20/25/30% food in Dark/Feudal/Castle/Imperial Age,Military (general),Military,0
+160,Incas,Civ Bonus,Villagers affected by Infantry Blacksmith upgrades starting in Castle Age,Villagers/Eco,Eco,1
+161,Incas,Unique Tech,Andean Sling (Skirmishers and Slingers no minimum range; Slingers +1 attack),Archery,Military,0
+162,Incas,Unique Tech,"Fabric Shields (Kamayuks, Slingers and Champi Warriors +1 melee/+1 pierce armor)",Infantry,Military,0
+163,Incas,Team Bonus,Start with a free Llama,Villagers/Eco,Eco,0
+164,Italians,Civ Bonus,Advancing to the next Age costs -15%,Villagers/Eco,Eco,0
+165,Italians,Civ Bonus,Foot Archers and Condottieri +1 melee/+1 pierce armor,Archery,Military,0
+166,Italians,Civ Bonus,Dock and University technologies cost -25%,Navy,Military,0
+167,Italians,Civ Bonus,Gunpowder Units cost -20%,Gunpowder,Military,0
+168,Italians,Civ Bonus,Fishing Ships cost -15%,Food,Eco,0
+169,Italians,Unique Tech,Silk Road (Trade Units cost -50%),Trade,Eco,0
+170,Italians,Unique Tech,Pirotechnia (Hand Cannoneers deal +15% pass through damage and are more accurate),Gunpowder,Military,0
+171,Italians,Team Bonus,Condottiero available at the Barracks in Imperial Age,Infantry,Military,0
+172,Japanese,Civ Bonus,"Mills, Lumber- and Mining Camps cost -50%",Villagers/Eco,Eco,1
+173,Japanese,Civ Bonus,Infantry attacks +33% faster starting in Feudal Age,Infantry,Military,0
+174,Japanese,Civ Bonus,Cavalry Archers +2 attack vs. Ranged Soldiers (except Skirmishers),Cavalry Archer,Military,0
+175,Japanese,Civ Bonus,Fishing Ships work +5/10/15/20% faster in Dark/Feudal/Castle/Imperial Age; +100% HP,Food,Eco,0
+176,Japanese,Unique Tech,Yasama (Watch Tower-line fires additional arrows),Defence,Military,0
+177,Japanese,Unique Tech,Kataparuto (Trebuchets attack and pack/unpack faster),Siege,Military,0
+178,Japanese,Team Bonus,Galley-line +4 line of sight,Navy,Military,0
+179,Jurchens,Civ Bonus,Meat of hunted and livestock animals doesn't decay,Food,Eco,0
+180,Jurchens,Civ Bonus,Mounted Units and Fire Lancers attack +25% faster starting in Feudal Age,Cavalry,Military,1
+181,Jurchens,Civ Bonus,Siege Engineers available in Castle Age,Siege,Military,0
+182,Jurchens,Civ Bonus,Siege and Fortification upgrades cost -75% wood and research +100% faster,Siege,Military,0
+183,Jurchens,Civ Bonus,Units receive -50% friendly fire damage,Military (general),Military,0
+184,Jurchens,Unique Tech,Fortified Bastions (Fortifications regenerate 500 HP per minute),Defence,Military,0
+185,Jurchens,Unique Tech,"Thunderclap Bombs (Rocket Carts, Grenadiers and Lou Chuans detonate when defeated; projectiles produce additional explosions)",Gunpowder,Military,0
+186,Jurchens,Team Bonus,Gunpowder Units +2 line of sight,Gunpowder,Military,0
+187,Khitans,Civ Bonus,Pastures replace Farms,Food,Eco,0
+188,Khitans,Civ Bonus,Melee attack upgrade effects are doubled,Military (general),Military,0
+189,Khitans,Civ Bonus,"Skirmishers, Spearman-, and Scout Cavalry-line train and upgrade +15% faster",Military (general),Military,1
+190,Khitans,Civ Bonus,Heavy Cavalry Archer upgrade available in Castle Age and costs -50%,Cavalry Archer,Military,0
+191,Khitans,Unique Tech,Lamellar Armor (Infantry and Skirmishers reflect 25% melee damage back to the attacker),Infantry,Military,0
+192,Khitans,Unique Tech,Ordo Cavalry (Cavalry regenerates HP in combat),Cavalry,Military,0
+193,Khitans,Team Bonus,Infantry +2 attack vs. Ranged Soldiers,Infantry,Military,0
+194,Khmer,Civ Bonus,No buildings required to advance to the next Age or to unlock other buildings,Villagers/Eco,Eco,0
+195,Khmer,Civ Bonus,Farmers don't require Mills or Town Centers to drop off food,Food,Eco,0
+196,Khmer,Civ Bonus,Villagers can garrison in Houses,Villagers/Eco,Eco,0
+197,Khmer,Civ Bonus,Battle Elephants move +10% faster,Elephants,Military,0
+198,Khmer,Unique Tech,Tusk Swords (Battle Elephants +3 attack),Elephants,Military,0
+199,Khmer,Unique Tech,Double Crossbow (Ballista Elephants and Scorpions fire an additional projectile),Elephants,Military,0
+200,Khmer,Team Bonus,Scorpions +1 range,Siege,Military,0
+201,Koreans,Civ Bonus,Stone miners work +20% faster,Stone,Eco,0
+202,Koreans,Civ Bonus,Ranged Soldiers and Infantry cost -50% wood,Military (general),Military,1
+203,Koreans,Civ Bonus,Archer armor and tower upgrades free (Bombard Tower requires Chemistry),Archery,Military,1
+204,Koreans,Civ Bonus,Warships cost -20% wood,Navy,Military,0
+205,Koreans,Unique Tech,Eupseong (Watch Tower-line +2 range),Defence,Military,0
+206,Koreans,Unique Tech,"Shinkichon (Rocket Carts and Turtle Ships +1 range, fire additional projectiles)",Gunpowder,Military,0
+207,Koreans,Team Bonus,Villagers +3 line of sight,Villagers/Eco,Eco,0
+208,Lithuanians,Civ Bonus,Each Town Center provides +100 food,Villagers/Eco,Eco,0
+209,Lithuanians,Civ Bonus,Spearman-line and Skirmisher-line move +10% faster,Infantry,Military,0
+210,Lithuanians,Civ Bonus,Each garrisoned Relic provides +1 attack to Knight-line and Leitis (maximum +4),Cavalry,Military,1
+211,Lithuanians,Unique Tech,Hill Forts (Town Centers +3 range),Defence,Military,1
+212,Lithuanians,Unique Tech,Tower Shields (Spearman-line and Skirmishers +2 pierce armor),Infantry,Military,0
+213,Lithuanians,Team Bonus,Monasteries work +20% faster,Monks,Military,0
+214,Magyars,Civ Bonus,Villagers defeat wolves with one strike,Villagers/Eco,Eco,0
+215,Magyars,Civ Bonus,Scout Cavalry-line costs -15%,Cavalry,Military,0
+216,Magyars,Civ Bonus,Melee attack upgrades free,Military (general),Military,0
+217,Magyars,Unique Tech,Corvinian Army (Magyar Huszar gold cost is replaced by additional food cost),Cavalry,Military,1
+218,Magyars,Unique Tech,"Recurve Bow (Mounted Archers +1 attack, +1 range)",Cavalry Archer,Military,0
+219,Magyars,Team Bonus,Mounted Archers train +25% faster,Cavalry Archer,Military,0
+220,Malay,Civ Bonus,Advancing to the next Age is +66% faster,Villagers/Eco,Eco,0
+221,Malay,Civ Bonus,Infantry armor upgrades free,Infantry,Military,0
+222,Malay,Civ Bonus,Battle Elephants cost -25/35% in Castle/Imperial Age,Elephants,Military,0
+223,Malay,Civ Bonus,Fish Traps cost -33% and provide +200% food,Food,Eco,0
+224,Malay,Unique Tech,Thalassocracy (Docks are upgraded to Harbors),Navy,Military,0
+225,Malay,Unique Tech,Forced Levy (Militia-line gold cost is replaced by additional food cost),Infantry,Military,0
+226,Malay,Team Bonus,Docks +6 line of sight,Navy,Military,0
+227,Malians,Civ Bonus,Buildings cost -15% wood,Wood,Eco,0
+228,Malians,Civ Bonus,Villagers drop off +10% more gold,Gold,Eco,0
+229,Malians,Civ Bonus,Barracks Units +1/+2/+3 pierce armor in Feudal/Castle/Imperial Age,Infantry,Military,0
+230,Malians,Unique Tech,Tigui (Town Centers fire arrows without garrison),Defence,Military,1
+231,Malians,Unique Tech,Farimba (Cavalry +5 attack),Cavalry,Military,0
+232,Malians,Team Bonus,Universities work +80% faster,Defence,Military,1
+233,Mapuche,Civ Bonus,Foragers drop off +25% food,Food,Eco,0
+234,Mapuche,Civ Bonus,Settlements can train Spearman-line and Skirmishers,Infantry,Military,0
+235,Mapuche,Civ Bonus,"Infantry, Slingers and Skirmishers +5/10/15 HP in Feudal/Castle/Imperial Age",Infantry,Military,0
+236,Mapuche,Civ Bonus,Mounted Units generate +3 gold when defeating military units,Cavalry,Military,0
+237,Mapuche,Civ Bonus,Enemy Castles are revealed on the map,Military (general),Military,1
+238,Mapuche,Unique Tech,"Malon (Bolas Riders, Slingers, and Skirmishers deal pass through damage)",Archery,Military,0
+239,Mapuche,Team Bonus,Spearman-line and Skirmishers +2 line of sight,Infantry,Military,0
+240,Mayans,Civ Bonus,"Start with +1 Villager, but -50 food",Villagers/Eco,Eco,0
+241,Mayans,Civ Bonus,Resources last +15% longer,Villagers/Eco,Eco,0
+242,Mayans,Civ Bonus,Foot Archers cost -10/20/30% in Feudal/Castle/Imperial Age,Archery,Military,0
+243,Mayans,Unique Tech,Hul'che Javelineers (Skirmishers fire an additional projectile),Archery,Military,0
+244,Mayans,Unique Tech,Holcans (Eagle Warriors +40 HP),Infantry,Military,0
+245,Mayans,Team Bonus,Walls cost -50%,Defence,Military,0
+246,Mongols,Civ Bonus,Hunters work +40% faster,Food,Eco,0
+247,Mongols,Civ Bonus,Cavalry Archers attack +25% faster,Cavalry Archer,Military,0
+248,Mongols,Civ Bonus,Scout Cavalry-line and Steppe Lancers +20/30% HP in Castle/Imperial Age,Cavalry,Military,0
+249,Mongols,Unique Tech,Nomads (Lost Houses do not decrease population space),Villagers/Eco,Eco,0
+250,Mongols,Unique Tech,Drill (Siege Workshop Units move +50% faster),Siege,Military,0
+251,Mongols,Team Bonus,Scout Cavalry-line +2 line of sight,Cavalry,Military,0
+252,Muisca,Civ Bonus,Advancing to the next Age costs -50% gold,Villagers/Eco,Eco,1
+253,Muisca,Civ Bonus,Settlements cost -33% and heal nearby units,Villagers/Eco,Eco,1
+254,Muisca,Civ Bonus,Champi Warriors and Archery Range Units +1/2/3 melee armor in Feudal/Castle/Imperial Age,Archery,Military,0
+255,Muisca,Civ Bonus,Monks regain faith +50% faster,Monks,Military,0
+256,Muisca,Civ Bonus,"Caravan, Guilds free",Trade,Eco,0
+257,Muisca,Unique Tech,Herbalism (Archer-line and Champi Warriors move +15% faster),Archery,Military,0
+258,Muisca,Unique Tech,Huaracas (Slingers +1 range; train +50% faster),Archery,Military,0
+259,Muisca,Team Bonus,Natural gold sources last +15% longer,Gold,Eco,0
+260,Persians,Civ Bonus,Start with +50 wood and +50 food,Villagers/Eco,Eco,1
+261,Persians,Civ Bonus,Town Centers and Docks +100% HP and work +5/10/15/20% faster in Dark/Feudal/Castle/Imperial Age,Villagers/Eco,Eco,1
+262,Persians,Civ Bonus,Parthian Tactics available in Castle Age,Cavalry Archer,Military,0
+263,Persians,Civ Bonus,Can build Caravanserai in Imperial Age,Trade,Eco,0
+264,Persians,Unique Tech,Kamandaran (Archer-line gold cost replaced by additional wood cost),Archery,Military,0
+265,Persians,Unique Tech,"Citadels (Castles +4 attack, +3 vs. Rams, +3 vs. Infantry and receive -25% bonus damage)",Defence,Military,1
+266,Persians,Team Bonus,Knight-line +2 attack vs. Ranged Soldiers,Cavalry,Military,0
+267,Poles,Civ Bonus,Folwark replaces Mill,Food,Eco,0
+268,Poles,Civ Bonus,Villagers regenerate 10/15/20 HP in Feudal/Castle/Imperial Age,Villagers/Eco,Eco,0
+269,Poles,Civ Bonus,Stone Miners generate gold in addition to stone,Gold,Eco,0
+270,Poles,Civ Bonus,Bloodlines and Scout Cavalry-line upgrades cost -50% food,Cavalry,Military,0
+271,Poles,Unique Tech,Szlachta Privileges (Knight-line costs -60% gold),Cavalry,Military,0
+272,Poles,Unique Tech,Lechitic Legacy (Scout Cavalry-line deals trample damage),Cavalry,Military,0
+273,Poles,Team Bonus,Scout Cavalry-line +1 attack vs. Ranged Soldiers,Cavalry,Military,0
+274,Portuguese,Civ Bonus,Foragers generate wood in addition to food,Food,Eco,0
+275,Portuguese,Civ Bonus,All units cost -20% gold,Military (general),Military,1
+276,Portuguese,Civ Bonus,Can build Feitoria in Imperial Age,Villagers/Eco,Eco,1
+277,Portuguese,Civ Bonus,Ships +10/15/20% HP in Feudal/Castle/Imperial Age,Navy,Military,0
+278,Portuguese,Unique Tech,Circumnavigation (Sets the entire map to explored; Ships train +33% faster),Navy,Military,0
+279,Portuguese,Unique Tech,Arquebus (Gunpowder Units fire more accurately at moving targets),Gunpowder,Military,0
+280,Portuguese,Team Bonus,Technologies research +25% faster,Villagers/Eco,Eco,0
+281,Romans,Civ Bonus,"Villagers gather, build, and repair +5% faster",Villagers/Eco,Eco,0
+282,Romans,Civ Bonus,Infantry armor upgrade effects are doubled,Infantry,Military,0
+283,Romans,Civ Bonus,Scorpions cost -50% gold,Siege,Military,0
+284,Romans,Civ Bonus,Galley-line and Dromons +1 melee/+1 pierce armor,Navy,Military,0
+285,Romans,Unique Tech,Ballistas (Scorpions attack +33% faster; Galley-line +2 attack),Siege,Military,0
+286,Romans,Unique Tech,"Comitatenses (Militia-line, Knight-line, and Centurions train +50% faster and receive a charge attack)",Infantry,Military,0
+287,Romans,Team Bonus,Scorpions minimum range reduced,Siege,Military,0
+288,Saracens,Civ Bonus,Market trading fee only 5%; Markets cost -100 wood,Trade,Eco,0
+289,Saracens,Civ Bonus,Camel Units +25% HP,Cavalry,Military,0
+290,Saracens,Civ Bonus,Galley-line attacks +25% faster,Navy,Military,0
+291,Saracens,Civ Bonus,"Transport Ships +100% HP, +20 carry capacity",Navy,Military,0
+292,Saracens,Unique Tech,Bimaristan (Monks passively heal multiple nearby units),Monks,Military,0
+293,Saracens,Unique Tech,Counterweights (Trebuchets and Mangonel-line +15% attack),Siege,Military,0
+294,Saracens,Team Bonus,Foot Archers and Skirmishers +2 attack vs. buildings,Archery,Military,0
+295,Saxons,Civ Bonus,"Mills, Lumber- and Mining Camps provide +35 food and +10 stone when built",Villagers/Eco,Eco,1
+296,Saxons,Civ Bonus,Foot Soldiers cost -5% per Town Center or Castle controlled (maximum -20%),Infantry,Military,0
+297,Saxons,Civ Bonus,Towers and Castles fire +100% base arrows starting in Castle Age,Defence,Military,0
+298,Saxons,Civ Bonus,Longships and Catapult Galleons +20% HP,Navy,Military,0
+299,Saxons,Unique Tech,Clerical Recruitment (Monks +1 conversion range; train +33% faster),Monks,Military,0
+300,Saxons,Unique Tech,Shield Wall (Infantry gain additional armor when massed),Infantry,Military,0
+301,Saxons,Team Bonus,Repairers work +25% faster,Villagers/Eco,Eco,0
+302,Shu,Civ Bonus,Lumberjacks generate food in addition to wood,Wood,Eco,0
+303,Shu,Civ Bonus,Archery Unit technologies at the Archery Range and Blacksmith cost -25%,Archery,Military,0
+304,Shu,Civ Bonus,Siege Weapons and Siege Warships move +10/15% faster in Castle/Imperial Age,Siege,Military,0
+305,Shu,Unique Tech,Coiled Serpent Array (Spearman-line and White Feather Guards gain additional HP when near each other),Infantry,Military,0
+306,Shu,Unique Tech,"Bolt Magazine (Archer-line, War Chariots and Lou Chuans fire additional projectiles)",Archery,Military,0
+307,Shu,Team Bonus,Foot Archers +2 line of sight,Archery,Military,0
+308,Sicilians,Civ Bonus,Start with +100 stone,Stone,Eco,0
+309,Sicilians,Civ Bonus,Farm upgrades provide +125% additional food,Food,Eco,0
+310,Sicilians,Civ Bonus,Soldiers receive -40% bonus damage,Military (general),Military,0
+311,Sicilians,Civ Bonus,"Can build Donjon in Dark Age, replaces Watch Tower-line",Defence,Military,0
+312,Sicilians,Civ Bonus,Fortifications built +50% faster; Town Centers built +100% faster,Defence,Military,0
+313,Sicilians,Unique Tech,First Crusade (Up to 5 Town Centers spawn 5 Serjeants each; units more resistant to conversion),Infantry,Military,1
+314,Sicilians,Unique Tech,Hauberk (Knight-line +1 melee/+2 pierce armor),Cavalry,Military,0
+315,Sicilians,Team Bonus,Transport Ships +5 line of sight and cost -50%,Navy,Military,0
+316,Slavs,Civ Bonus,Farmers work +15% faster,Food,Eco,0
+317,Slavs,Civ Bonus,"Arson, Gambesons free",Infantry,Military,0
+318,Slavs,Civ Bonus,Siege Workshop Units cost -15%,Siege,Military,0
+319,Slavs,Civ Bonus,Monks move +20% faster,Monks,Military,0
+320,Slavs,Unique Tech,Detinets (Replaces 40% of Castle and Watch Tower-line stone cost with additional wood cost),Defence,Military,0
+321,Slavs,Unique Tech,Druzhina (Infantry deals trample damage),Infantry,Military,0
+322,Slavs,Team Bonus,Military buildings (except Castles) provide +5 population space,Military (general),Military,1
+323,Spanish,Civ Bonus,Builders work +30% faster,Villagers/Eco,Eco,0
+324,Spanish,Civ Bonus,Receive +20 gold for each technology researched,Gold,Eco,0
+325,Spanish,Civ Bonus,Blacksmith upgrades cost no gold,Military (general),Military,1
+326,Spanish,Civ Bonus,Gunpowder Units attack +18% faster,Gunpowder,Military,0
+327,Spanish,Civ Bonus,Cannon Galleons fire more accurately at moving targets,Gunpowder,Military,0
+328,Spanish,Unique Tech,Inquisition (Monks and Missionaries convert faster; Missionaries +1 range),Monks,Military,0
+329,Spanish,Unique Tech,"Supremacy (Villagers +40 HP, +6 attack, +2 melee/+2 pierce armor)",Villagers/Eco,Eco,0
+330,Spanish,Team Bonus,Trade Units generate +25% gold,Trade,Eco,0
+331,Tatars,Civ Bonus,Livestock animals last +50% longer,Food,Eco,0
+332,Tatars,Civ Bonus,Units deal +25% damage when fighting from higher elevation,Military (general),Military,0
+333,Tatars,Civ Bonus,New Town Centers spawn 2 Sheep starting in Castle Age,Food,Eco,1
+334,Tatars,Civ Bonus,"Thumb Ring, Parthian Tactics free",Cavalry Archer,Military,0
+335,Tatars,Unique Tech,"Silk Armor (Scout Cavalry-line, Steppe Lancers and Cavalry Archers +1 melee/+1 pierce armor)",Cavalry Archer,Military,0
+336,Tatars,Unique Tech,Timurid Siegecraft (Trebuchets +2 range),Siege,Military,0
+337,Tatars,Team Bonus,Mounted Archers +2 line of sight,Cavalry Archer,Military,0
+338,Teutons,Civ Bonus,Farms cost -40%,Food,Eco,0
+339,Teutons,Civ Bonus,Town Centers +10 garrison capacity; Towers +5 garrison capacity,Defence,Military,0
+340,Teutons,Civ Bonus,Infantry and Mounted Units +1/+2 melee armor in Castle/Imperial Age,Military (general),Military,1
+341,Teutons,Civ Bonus,Monks +100% healing range,Monks,Military,0
+342,Teutons,Civ Bonus,"Murder Holes, Herbal Medicine free",Defence,Military,0
+343,Teutons,Unique Tech,Ironclad (Siege Weapons +4 melee armor),Siege,Military,0
+344,Teutons,Unique Tech,"Crenellations (Castles +3 range, garrisoned Infantry fires arrows)",Defence,Military,1
+345,Teutons,Team Bonus,Units more resistant to conversion,Military (general),Military,1
+346,Tupi,Civ Bonus,Start with +25 of each resource,Villagers/Eco,Eco,0
+347,Tupi,Civ Bonus,Villagers can garrison in Settlements,Villagers/Eco,Eco,0
+348,Tupi,Civ Bonus,Fallen units return 15% of their cost,Military (general),Military,0
+349,Tupi,Civ Bonus,Archery Range and Barracks upgrades cost -50% food,Military (general),Military,1
+350,Tupi,Unique Tech,Caciques (Champi Warriors and Slingers attack +25% faster),Archery,Military,0
+351,Tupi,Unique Tech,Curare (Foot Archers and Fortifications deal poison damage),Archery,Military,0
+352,Tupi,Team Bonus,Towers and Castles provide +10 population space,Defence,Military,0
+353,Turks,Civ Bonus,Gold miners work +25% faster,Gold,Eco,0
+354,Turks,Civ Bonus,Scout Cavalry-line +1 pierce armor and upgrades free,Cavalry,Military,0
+355,Turks,Civ Bonus,Chemistry free; Gunpowder technologies costs -50%,Gunpowder,Military,0
+356,Turks,Civ Bonus,Gunpowder Units +25% HP,Gunpowder,Military,0
+357,Turks,Unique Tech,Sipahi (Mounted Archers +20 HP),Cavalry Archer,Military,0
+358,Turks,Unique Tech,"Artillery (Bombard Towers, Bombard Cannons, Cannon Galleons +2 range)",Gunpowder,Military,0
+359,Turks,Team Bonus,Gunpowder Units train +25% faster,Gunpowder,Military,0
+360,Varangians,Civ Bonus,"Shepherding, fishing, and hunting also generate gold",Food,Eco,0
+361,Varangians,Civ Bonus,Bloodlines and Caravan effects +50%,Cavalry,Military,1
+362,Varangians,Civ Bonus,Varangian Guards attack +25% faster and generate +50% gold,Infantry,Military,1
+363,Varangians,Civ Bonus,Longships and Catapult Galleons attack +15% faster,Navy,Military,0
+364,Varangians,Unique Tech,Vendel Legacy (Knight-line deals trample damage),Cavalry,Military,0
+365,Varangians,Unique Tech,Gothikon (Varangian Guards throw axes periodically),Infantry,Military,1
+366,Varangians,Team Bonus,Knight-line +1 attack vs. Infantry,Cavalry,Military,1
+367,Vietnamese,Civ Bonus,Enemy Town Centers are revealed at the start of the game,Military (general),Military,1
+368,Vietnamese,Civ Bonus,Economic upgrades cost no wood and research +100% faster,Villagers/Eco,Eco,1
+369,Vietnamese,Civ Bonus,Foot Archers and Skirmishers +20% HP,Archery,Military,0
+370,Vietnamese,Civ Bonus,Conscription free,Military (general),Military,0
+371,Vietnamese,Unique Tech,Chatras (Battle Elephants +100 HP),Elephants,Military,0
+372,Vietnamese,Unique Tech,Paper Money (Lumberjacks slowly generate gold in addition to wood),Gold,Eco,1
+373,Vietnamese,Team Bonus,Imperial Skirmisher upgrade available in Imperial Age,Archery,Military,0
+374,Vikings,Civ Bonus,"Wheelbarrow, Hand Cart free",Villagers/Eco,Eco,0
+375,Vikings,Civ Bonus,Infantry +20% HP starting in Feudal Age,Infantry,Military,0
+376,Vikings,Civ Bonus,Warships cost -10/15/20% in Feudal/Castle/Imperial Age,Navy,Military,0
+377,Vikings,Unique Tech,"Chieftains (Infantry +5 attack vs. Cavalry, +4 vs. Camel Units)",Infantry,Military,0
+378,Vikings,Unique Tech,Bogsveigar (Archer-line and Longships +1 attack),Archery,Military,1
+379,Vikings,Team Bonus,Docks cost -15%,Navy,Military,0
+380,Wei,Civ Bonus,Receive one free Villager for each economic upgrade researched,Villagers/Eco,Eco,0
+381,Wei,Civ Bonus,Hei Guang Cavalry and Xianbei Raider +20/30% HP in Castle/Imperial Age,Cavalry,Military,0
+382,Wei,Civ Bonus,Traction Trebuchets and Lou Chuans cost -25%,Siege,Military,0
+383,Wei,Unique Tech,Tuntian (Soldiers passively produce food),Food,Eco,1
+384,Wei,Unique Tech,Ming Guang Armor (Mounted Units +4 melee armor),Cavalry,Military,0
+385,Wei,Team Bonus,Cavalry +2 attack vs. Siege Weapons,Cavalry,Military,1
+386,Wu,Civ Bonus,Military production buildings and Docks provide +55 food when built,Food,Eco,1
+387,Wu,Civ Bonus,Infantry regenerates 10/15/30 HP per minute in Feudal/Castle/Imperial Age,Infantry,Military,0
+388,Wu,Civ Bonus,Jian Swordsmen and Hei Guang Cavalry +2 attack in Imperial Age,Infantry,Military,0
+389,Wu,Civ Bonus,"Careening, Dry Dock free",Navy,Military,0
+390,Wu,Unique Tech,Red Cliffs Tactics (Demolition Ships and Fire Archers deal fire damage to ships and buildings),Navy,Military,0
+391,Wu,Unique Tech,Sitting Tiger (Traction Trebuchets and Lou Chuan trebuchet weapons fire additional projectiles),Siege,Military,0
+392,Wu,Team Bonus,Houses built +100% faster,Villagers/Eco,Eco,0
