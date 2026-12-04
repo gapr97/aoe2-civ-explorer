@@ -38,11 +38,16 @@ bad = players.loc[players.civ.isna(), "match_id"].unique()
 players = players[~players.match_id.isin(bad)]
 matches = matches[matches.match_id.isin(players.match_id)]
 
-# civ names must match dim_civ from the tech tree
+# civ names come in lowercase ("britons"): match them to dim_civ ignoring case
 dim_civ = pd.read_csv(f"https://raw.githubusercontent.com/{USER}/{REPO}/main/data/processed/dim_civ.csv")
+civ_lookup = {c.lower(): c for c in dim_civ.civ}
+players["civ"] = players.civ.str.lower().map(civ_lookup).fillna(players.civ)
 unknown = sorted(set(players.civ) - set(dim_civ.civ))
 if unknown:
     print("civ names not in dim_civ (fix the spelling or add them):", unknown)
+missing_civs = sorted(set(dim_civ.civ) - set(players.civ))
+if missing_civs:
+    print("civs with no games in this data (probably not mapped by the source yet):", missing_civs)
 
 # ---------- 2. Elo brackets and game-length buckets ----------
 ELO_BINS = [0, 1000, 1200, 1400, 1600, 1800, 10_000]
@@ -78,32 +83,58 @@ def agg(df, keys):
              .reset_index())
     return out
 
-fact_civ_games = agg(games_rows, ["civ", "map", "elo_bracket", "ladder", "patch"])
 fact_civ_duration = agg(one, ["civ", "duration_bucket", "elo_bracket"])
 fact_matchups = agg(one, ["civ", "opp_civ", "elo_bracket"])
 
-# ---------- 4. Map types ----------
-# Common ranked maps. Anything not listed comes out blank: fill those in by hand.
-MAP_TYPES = {
-    "Arabia": "Open", "Golden Pit": "Open", "Gold Rush": "Open", "Steppe": "Open",
-    "African Clearing": "Open", "Atacama": "Open", "Bog Islands": "Water",
-    "Arena": "Closed", "Black Forest": "Closed", "Hideout": "Closed", "Fortress": "Closed",
-    "Hill Fort": "Closed", "Acropolis": "Closed", "Socotra": "Closed", "Cenotes": "Closed",
-    "Islands": "Water", "Team Islands": "Water", "Baltic": "Water", "Archipelago": "Water",
-    "Nomad": "Nomad", "Land Nomad": "Nomad", "Land Madness": "Nomad",
-    "Four Lakes": "Hybrid", "Coastal": "Hybrid", "Mediterranean": "Hybrid",
-    "Continental": "Hybrid", "Lombardia": "Hybrid", "Rivers": "Hybrid",
-    "Highland": "Land", "Valley": "Land", "Mongolia": "Land", "Scandinavia": "Hybrid",
-    "MegaRandom": "Random", "Megarandom": "Random",
+# ---------- 4. Map names and types ----------
+# Map names come as "black_forest", "africanclearing"... Normalise them to a key
+# (lowercase letters only), then give each a readable name and a type.
+# Maps not listed keep a tidied name and a blank type: fill those in by hand.
+import re
+def map_key(name):
+    return re.sub(r"[^a-z]", "", str(name).lower())
+
+MAPS = {  # key: (display name, type)
+    "arabia": ("Arabia", "Open"), "goldenpit": ("Golden Pit", "Open"),
+    "goldrush": ("Gold Rush", "Open"), "steppe": ("Steppe", "Open"),
+    "africanclearing": ("African Clearing", "Open"), "atacama": ("Atacama", "Open"),
+    "oasis": ("Oasis", "Open"), "budapest": ("Budapest", "Open"),
+    "kilimanjaro": ("Kilimanjaro", "Open"),
+    "arena": ("Arena", "Closed"), "blackforest": ("Black Forest", "Closed"),
+    "hideout": ("Hideout", "Closed"), "fortress": ("Fortress", "Closed"),
+    "hillfort": ("Hill Fort", "Closed"), "acropolis": ("Acropolis", "Closed"),
+    "socotra": ("Socotra", "Closed"), "cenotes": ("Cenotes", "Closed"),
+    "islands": ("Islands", "Water"), "teamislands": ("Team Islands", "Water"),
+    "baltic": ("Baltic", "Water"), "archipelago": ("Archipelago", "Water"),
+    "nomad": ("Nomad", "Nomad"), "landnomad": ("Land Nomad", "Nomad"),
+    "landmadness": ("Land Madness", "Nomad"),
+    "fourlakes": ("Four Lakes", "Hybrid"), "coastal": ("Coastal", "Hybrid"),
+    "mediterranean": ("Mediterranean", "Hybrid"), "continental": ("Continental", "Hybrid"),
+    "lombardia": ("Lombardia", "Hybrid"), "rivers": ("Rivers", "Hybrid"),
+    "scandinavia": ("Scandinavia", "Hybrid"),
+    "highland": ("Highland", "Land"), "valley": ("Valley", "Land"), "mongolia": ("Mongolia", "Land"),
+    "megarandom": ("MegaRandom", "Random"),
+    "emrunestones": ("Runestones (Empire Wars)", "Open"),
 }
+def map_name(raw):
+    k = map_key(raw)
+    if k in MAPS:
+        return MAPS[k][0]
+    return str(raw).replace("_", " ").strip().title()
+
+name_to_type = {v[0]: v[1] for v in MAPS.values()}
+games_rows["map"] = games_rows["map"].map(map_name)
+
+fact_civ_games = agg(games_rows, ["civ", "map", "elo_bracket", "ladder", "patch"])
+
 maps = (games_rows.groupby("map").size().rename("games").reset_index()
         .sort_values("games", ascending=False))
-maps["map_type"] = maps["map"].map(MAP_TYPES).fillna("")
+maps["map_type"] = maps["map"].map(name_to_type).fillna("")
 dim_map = maps[["map", "map_type", "games"]]
 missing = dim_map[dim_map.map_type == ""]
 if len(missing):
-    print(f"\n{len(missing)} maps need a map_type (most played first):")
-    print(missing.head(20).to_string(index=False))
+    print(f"\n{len(missing)} maps need a map_type - add them to MAPS above:")
+    print(missing.to_string(index=False))
 
 dim_elo = pd.DataFrame({"elo_bracket": ELO_LABELS, "sort": range(len(ELO_LABELS))})
 
