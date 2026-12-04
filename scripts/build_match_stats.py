@@ -115,6 +115,10 @@ MAPS = {  # key: (display name, type)
     "highland": ("Highland", "Land"), "valley": ("Valley", "Land"), "mongolia": ("Mongolia", "Land"),
     "megarandom": ("MegaRandom", "Random"),
     "emrunestones": ("Runestones (Empire Wars)", "Open"),
+    "glade": ("Glade", "Closed"),          # bases ringed by forest, one opening to an open middle
+    "marketplace": ("Marketplace", "Open"),  # forest only in the middle
+    "seasons": ("Seasons", "Land"),          # players split by a (partly) walkable river
+    "haboob": ("Haboob", "Open"),            # open middle, small forests between players
 }
 def map_name(raw):
     k = map_key(raw)
