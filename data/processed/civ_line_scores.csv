@@ -1,0 +1,561 @@
+﻿civ,line,tech_have,tech_total,tech_pct,bonus_count,unique_unit_count,score
+Armenians,Archery,11,12,0.917,0,1,6.5
+Armenians,Cavalry Archer,9,12,0.75,0,0,4.5
+Armenians,Cavalry,11,14,0.786,0,0,4.7
+Armenians,Infantry,17,17,1.0,2,1,9.0
+Armenians,Siege,8,10,0.8,0,0,4.8
+Armenians,Gunpowder,2,6,0.333,0,0,2.0
+Armenians,Navy,10,12,0.833,2,0,7.0
+Armenians,Monks,12,12,1.0,1,0,7.0
+Armenians,Defence,6,9,0.667,0,0,4.0
+Armenians,Eco,11,14,0.786,2,0,6.7
+Aztecs,Archery,10,12,0.833,1,0,6.0
+Aztecs,Cavalry Archer,5,12,0.417,0,0,2.5
+Aztecs,Cavalry,3,14,0.214,0,0,1.3
+Aztecs,Infantry,16,17,0.941,1,1,7.6
+Aztecs,Siege,9,10,0.9,0,0,5.4
+Aztecs,Gunpowder,1,6,0.167,0,0,1.0
+Aztecs,Navy,9,12,0.75,0,0,4.5
+Aztecs,Monks,12,12,1.0,1,0,7.0
+Aztecs,Defence,5,9,0.556,0,0,3.3
+Aztecs,Eco,12,14,0.857,2,0,7.1
+Bengalis,Archery,11,12,0.917,0,0,5.5
+Bengalis,Cavalry Archer,8,12,0.667,0,1,5.0
+Bengalis,Cavalry,10,14,0.714,3,0,7.3
+Bengalis,Infantry,16,17,0.941,0,0,5.6
+Bengalis,Siege,6,10,0.6,0,0,3.6
+Bengalis,Gunpowder,3,6,0.5,0,0,3.0
+Bengalis,Navy,11,12,0.917,1,0,6.5
+Bengalis,Monks,11,12,0.917,2,0,7.5
+Bengalis,Defence,8,9,0.889,0,0,5.3
+Bengalis,Eco,12,14,0.857,1,0,6.1
+Berbers,Archery,11,12,0.917,0,1,6.5
+Berbers,Cavalry Archer,11,12,0.917,0,1,6.5
+Berbers,Cavalry,13,14,0.929,2,0,7.6
+Berbers,Infantry,15,17,0.882,0,0,5.3
+Berbers,Siege,8,10,0.8,0,0,4.8
+Berbers,Gunpowder,5,6,0.833,0,0,5.0
+Berbers,Navy,12,12,1.0,1,0,7.0
+Berbers,Monks,10,12,0.833,0,0,5.0
+Berbers,Defence,7,9,0.778,1,0,5.7
+Berbers,Eco,13,14,0.929,1,0,6.6
+Bohemians,Archery,11,12,0.917,0,0,5.5
+Bohemians,Cavalry Archer,7,12,0.583,0,0,3.5
+Bohemians,Cavalry,10,14,0.714,0,0,4.3
+Bohemians,Infantry,16,17,0.941,1,0,6.6
+Bohemians,Siege,8,10,0.8,0,0,4.8
+Bohemians,Gunpowder,6,6,1.0,2,2,10.0
+Bohemians,Navy,8,12,0.667,0,0,4.0
+Bohemians,Monks,12,12,1.0,1,0,7.0
+Bohemians,Defence,7,9,0.778,0,0,4.7
+Bohemians,Eco,12,14,0.857,3,0,8.1
+Britons,Archery,11,12,0.917,2,1,8.5
+Britons,Cavalry Archer,7,12,0.583,0,0,3.5
+Britons,Cavalry,11,14,0.786,0,0,4.7
+Britons,Infantry,17,17,1.0,0,0,6.0
+Britons,Siege,8,10,0.8,1,0,5.8
+Britons,Gunpowder,2,6,0.333,0,0,2.0
+Britons,Navy,12,12,1.0,0,0,6.0
+Britons,Monks,9,12,0.75,0,0,4.5
+Britons,Defence,9,9,1.0,0,0,6.0
+Britons,Eco,12,14,0.857,2,0,7.1
+Bulgarians,Archery,9,12,0.75,0,0,4.5
+Bulgarians,Cavalry Archer,11,12,0.917,0,0,5.5
+Bulgarians,Cavalry,13,14,0.929,1,1,7.6
+Bulgarians,Infantry,16,17,0.941,2,0,7.6
+Bulgarians,Siege,10,10,1.0,0,0,6.0
+Bulgarians,Gunpowder,2,6,0.333,0,0,2.0
+Bulgarians,Navy,8,12,0.667,0,0,4.0
+Bulgarians,Monks,8,12,0.667,0,0,4.0
+Bulgarians,Defence,6,9,0.667,1,0,5.0
+Bulgarians,Eco,12,14,0.857,1,0,6.1
+Burgundians,Archery,9,12,0.75,0,0,4.5
+Burgundians,Cavalry Archer,6,12,0.5,0,0,3.0
+Burgundians,Cavalry,13,14,0.929,2,1,8.6
+Burgundians,Infantry,16,17,0.941,1,1,7.6
+Burgundians,Siege,6,10,0.6,0,0,3.6
+Burgundians,Gunpowder,6,6,1.0,1,0,7.0
+Burgundians,Navy,9,12,0.75,0,0,4.5
+Burgundians,Monks,10,12,0.833,0,0,5.0
+Burgundians,Defence,8,9,0.889,0,0,5.3
+Burgundians,Eco,14,14,1.0,2,0,8.0
+Burmese,Archery,8,12,0.667,0,0,4.0
+Burmese,Cavalry Archer,9,12,0.75,0,0,4.5
+Burmese,Cavalry,13,14,0.929,3,0,8.6
+Burmese,Infantry,17,17,1.0,1,0,7.0
+Burmese,Siege,8,10,0.8,0,0,4.8
+Burmese,Gunpowder,4,6,0.667,0,0,4.0
+Burmese,Navy,9,12,0.75,0,0,4.5
+Burmese,Monks,11,12,0.917,1,0,6.5
+Burmese,Defence,7,9,0.778,0,0,4.7
+Burmese,Eco,13,14,0.929,1,0,6.6
+Byzantines,Archery,12,12,1.0,0,0,6.0
+Byzantines,Cavalry Archer,10,12,0.833,0,0,5.0
+Byzantines,Cavalry,12,14,0.857,1,1,7.1
+Byzantines,Infantry,16,17,0.941,0,0,5.6
+Byzantines,Siege,7,10,0.7,0,0,4.2
+Byzantines,Gunpowder,4,6,0.667,0,0,4.0
+Byzantines,Navy,12,12,1.0,2,0,8.0
+Byzantines,Monks,11,12,0.917,0,0,5.5
+Byzantines,Defence,6,9,0.667,1,0,5.0
+Byzantines,Eco,14,14,1.0,2,0,8.0
+Celts,Archery,9,12,0.75,0,0,4.5
+Celts,Cavalry Archer,6,12,0.5,0,0,3.0
+Celts,Cavalry,12,14,0.857,0,0,5.1
+Celts,Infantry,16,17,0.941,1,1,7.6
+Celts,Siege,10,10,1.0,2,0,8.0
+Celts,Gunpowder,2,6,0.333,0,0,2.0
+Celts,Navy,11,12,0.917,0,0,5.5
+Celts,Monks,7,12,0.583,0,0,3.5
+Celts,Defence,8,9,0.889,1,0,6.3
+Celts,Eco,11,14,0.786,2,0,6.7
+Chinese,Archery,12,12,1.0,0,1,7.0
+Chinese,Cavalry Archer,10,12,0.833,0,0,5.0
+Chinese,Cavalry,12,14,0.857,0,0,5.1
+Chinese,Infantry,16,17,0.941,0,0,5.6
+Chinese,Siege,6,10,0.6,0,0,3.6
+Chinese,Gunpowder,2,6,0.333,2,0,4.0
+Chinese,Navy,11,12,0.917,0,1,6.5
+Chinese,Monks,10,12,0.833,0,0,5.0
+Chinese,Defence,8,9,0.889,1,0,6.3
+Chinese,Eco,11,14,0.786,3,0,7.7
+Cumans,Archery,10,12,0.833,0,0,5.0
+Cumans,Cavalry Archer,10,12,0.833,1,1,7.0
+Cumans,Cavalry,13,14,0.929,2,0,7.6
+Cumans,Infantry,16,17,0.941,0,0,5.6
+Cumans,Siege,8,10,0.8,1,0,5.8
+Cumans,Gunpowder,1,6,0.167,0,0,1.0
+Cumans,Navy,9,12,0.75,0,0,4.5
+Cumans,Monks,8,12,0.667,0,0,4.0
+Cumans,Defence,4,9,0.444,0,0,2.7
+Cumans,Eco,12,14,0.857,1,0,6.1
+Danes,Archery,11,12,0.917,0,0,5.5
+Danes,Cavalry Archer,9,12,0.75,0,0,4.5
+Danes,Cavalry,11,14,0.786,0,0,4.7
+Danes,Infantry,17,17,1.0,1,1,8.0
+Danes,Siege,10,10,1.0,1,0,7.0
+Danes,Gunpowder,1,6,0.167,0,0,1.0
+Danes,Navy,9,12,0.75,1,0,5.5
+Danes,Monks,8,12,0.667,0,0,4.0
+Danes,Defence,7,9,0.778,0,0,4.7
+Danes,Eco,10,14,0.714,1,0,5.3
+Dravidians,Archery,12,12,1.0,1,0,7.0
+Dravidians,Cavalry Archer,8,12,0.667,0,0,4.0
+Dravidians,Cavalry,8,14,0.571,1,0,4.4
+Dravidians,Infantry,17,17,1.0,1,1,8.0
+Dravidians,Siege,6,10,0.6,1,0,4.6
+Dravidians,Gunpowder,6,6,1.0,0,0,6.0
+Dravidians,Navy,12,12,1.0,0,1,7.0
+Dravidians,Monks,8,12,0.667,0,0,4.0
+Dravidians,Defence,8,9,0.889,0,0,5.3
+Dravidians,Eco,10,14,0.714,2,0,6.3
+Ethiopians,Archery,12,12,1.0,1,0,7.0
+Ethiopians,Cavalry Archer,10,12,0.833,0,0,5.0
+Ethiopians,Cavalry,11,14,0.786,1,0,5.7
+Ethiopians,Infantry,15,17,0.882,1,1,7.3
+Ethiopians,Siege,10,10,1.0,1,0,7.0
+Ethiopians,Gunpowder,3,6,0.5,0,0,3.0
+Ethiopians,Navy,10,12,0.833,0,0,5.0
+Ethiopians,Monks,10,12,0.833,0,0,5.0
+Ethiopians,Defence,7,9,0.778,0,0,4.7
+Ethiopians,Eco,12,14,0.857,1,0,6.1
+Franks,Archery,8,12,0.667,0,0,4.0
+Franks,Cavalry Archer,5,12,0.417,1,0,3.5
+Franks,Cavalry,12,14,0.857,2,0,7.1
+Franks,Infantry,17,17,1.0,0,1,7.0
+Franks,Siege,8,10,0.8,0,0,4.8
+Franks,Gunpowder,4,6,0.667,0,0,4.0
+Franks,Navy,11,12,0.917,0,0,5.5
+Franks,Monks,10,12,0.833,0,0,5.0
+Franks,Defence,7,9,0.778,1,0,5.7
+Franks,Eco,11,14,0.786,2,0,6.7
+Georgians,Archery,9,12,0.75,0,0,4.5
+Georgians,Cavalry Archer,10,12,0.833,0,0,5.0
+Georgians,Cavalry,13,14,0.929,2,1,8.6
+Georgians,Infantry,17,17,1.0,0,0,6.0
+Georgians,Siege,10,10,1.0,0,0,6.0
+Georgians,Gunpowder,3,6,0.5,0,0,3.0
+Georgians,Navy,9,12,0.75,0,0,4.5
+Georgians,Monks,10,12,0.833,0,0,5.0
+Georgians,Defence,8,9,0.889,1,0,6.3
+Georgians,Eco,12,14,0.857,2,0,7.1
+Goths,Archery,10,12,0.833,0,0,5.0
+Goths,Cavalry Archer,10,12,0.833,0,0,5.0
+Goths,Cavalry,12,14,0.857,0,0,5.1
+Goths,Infantry,14,17,0.824,4,1,8.9
+Goths,Siege,7,10,0.7,0,0,4.2
+Goths,Gunpowder,3,6,0.5,0,0,3.0
+Goths,Navy,11,12,0.917,0,0,5.5
+Goths,Monks,8,12,0.667,0,0,4.0
+Goths,Defence,4,9,0.444,0,0,2.7
+Goths,Eco,13,14,0.929,3,0,8.6
+Gurjaras,Archery,10,12,0.833,0,0,5.0
+Gurjaras,Cavalry Archer,8,12,0.667,0,0,4.0
+Gurjaras,Cavalry,10,14,0.714,2,2,8.3
+Gurjaras,Infantry,11,17,0.647,0,1,4.9
+Gurjaras,Siege,5,10,0.5,0,0,3.0
+Gurjaras,Gunpowder,4,6,0.667,0,0,4.0
+Gurjaras,Navy,10,12,0.833,0,0,5.0
+Gurjaras,Monks,10,12,0.833,0,0,5.0
+Gurjaras,Defence,8,9,0.889,0,0,5.3
+Gurjaras,Eco,12,14,0.857,2,0,7.1
+Hindustanis,Archery,11,12,0.917,0,0,5.5
+Hindustanis,Cavalry Archer,11,12,0.917,0,0,5.5
+Hindustanis,Cavalry,11,14,0.786,1,1,6.7
+Hindustanis,Infantry,14,17,0.824,0,1,5.9
+Hindustanis,Siege,5,10,0.5,0,0,3.0
+Hindustanis,Gunpowder,5,6,0.833,2,0,7.0
+Hindustanis,Navy,8,12,0.667,0,0,4.0
+Hindustanis,Monks,10,12,0.833,0,0,5.0
+Hindustanis,Defence,5,9,0.556,0,0,3.3
+Hindustanis,Eco,11,14,0.786,3,0,7.7
+Huns,Archery,10,12,0.833,0,0,5.0
+Huns,Cavalry Archer,11,12,0.917,1,0,6.5
+Huns,Cavalry,14,14,1.0,1,1,8.0
+Huns,Infantry,14,17,0.824,0,0,4.9
+Huns,Siege,6,10,0.6,1,0,4.6
+Huns,Gunpowder,1,6,0.167,0,0,1.0
+Huns,Navy,10,12,0.833,0,0,5.0
+Huns,Monks,8,12,0.667,1,0,5.0
+Huns,Defence,2,9,0.222,0,0,1.3
+Huns,Eco,11,14,0.786,2,0,6.7
+Incas,Archery,12,12,1.0,1,0,7.0
+Incas,Cavalry Archer,7,12,0.583,0,0,3.5
+Incas,Cavalry,3,14,0.214,0,0,1.3
+Incas,Infantry,11,17,0.647,1,1,5.9
+Incas,Siege,9,10,0.9,0,0,5.4
+Incas,Gunpowder,1,6,0.167,0,0,1.0
+Incas,Navy,11,12,0.917,0,0,5.5
+Incas,Monks,10,12,0.833,0,0,5.0
+Incas,Defence,8,9,0.889,0,0,5.3
+Incas,Eco,13,14,0.929,3,0,8.6
+Italians,Archery,12,12,1.0,1,1,8.0
+Italians,Cavalry Archer,9,12,0.75,0,0,4.5
+Italians,Cavalry,13,14,0.929,0,0,5.6
+Italians,Infantry,15,17,0.882,0,1,6.3
+Italians,Siege,6,10,0.6,0,0,3.6
+Italians,Gunpowder,6,6,1.0,2,0,8.0
+Italians,Navy,11,12,0.917,1,0,6.5
+Italians,Monks,11,12,0.917,0,0,5.5
+Italians,Defence,9,9,1.0,0,0,6.0
+Italians,Eco,13,14,0.929,3,0,8.6
+Japanese,Archery,12,12,1.0,0,0,6.0
+Japanese,Cavalry Archer,12,12,1.0,1,0,7.0
+Japanese,Cavalry,11,14,0.786,0,0,4.7
+Japanese,Infantry,17,17,1.0,1,1,8.0
+Japanese,Siege,8,10,0.8,1,0,5.8
+Japanese,Gunpowder,4,6,0.667,0,0,4.0
+Japanese,Navy,11,12,0.917,0,0,5.5
+Japanese,Monks,11,12,0.917,0,0,5.5
+Japanese,Defence,7,9,0.778,1,0,5.7
+Japanese,Eco,12,14,0.857,2,0,7.1
+Jurchens,Archery,10,12,0.833,0,0,5.0
+Jurchens,Cavalry Archer,10,12,0.833,0,0,5.0
+Jurchens,Cavalry,11,14,0.786,1,1,6.7
+Jurchens,Infantry,13,17,0.765,0,0,4.6
+Jurchens,Siege,7,10,0.7,2,0,6.2
+Jurchens,Gunpowder,2,6,0.333,1,1,4.0
+Jurchens,Navy,9,12,0.75,0,0,4.5
+Jurchens,Monks,9,12,0.75,0,0,4.5
+Jurchens,Defence,8,9,0.889,1,0,6.3
+Jurchens,Eco,14,14,1.0,1,0,7.0
+Khitans,Archery,11,12,0.917,0,0,5.5
+Khitans,Cavalry Archer,11,12,0.917,1,0,6.5
+Khitans,Cavalry,9,14,0.643,1,0,4.9
+Khitans,Infantry,15,17,0.882,1,1,7.3
+Khitans,Siege,6,10,0.6,0,1,4.6
+Khitans,Gunpowder,2,6,0.333,0,0,2.0
+Khitans,Navy,8,12,0.667,0,0,4.0
+Khitans,Monks,9,12,0.75,0,0,4.5
+Khitans,Defence,5,9,0.556,0,0,3.3
+Khitans,Eco,10,14,0.714,1,0,5.3
+Khmer,Archery,11,12,0.917,0,0,5.5
+Khmer,Cavalry Archer,11,12,0.917,0,0,5.5
+Khmer,Cavalry,13,14,0.929,3,0,8.6
+Khmer,Infantry,13,17,0.765,0,0,4.6
+Khmer,Siege,9,10,0.9,0,1,6.4
+Khmer,Gunpowder,4,6,0.667,0,0,4.0
+Khmer,Navy,10,12,0.833,0,0,5.0
+Khmer,Monks,9,12,0.75,0,0,4.5
+Khmer,Defence,8,9,0.889,0,0,5.3
+Khmer,Eco,11,14,0.786,3,0,7.7
+Koreans,Archery,12,12,1.0,1,0,7.0
+Koreans,Cavalry Archer,10,12,0.833,0,1,6.0
+Koreans,Cavalry,10,14,0.714,0,0,4.3
+Koreans,Infantry,15,17,0.882,0,0,5.3
+Koreans,Siege,5,10,0.5,0,0,3.0
+Koreans,Gunpowder,6,6,1.0,1,0,7.0
+Koreans,Navy,9,12,0.75,1,1,6.5
+Koreans,Monks,8,12,0.667,0,0,4.0
+Koreans,Defence,8,9,0.889,1,0,6.3
+Koreans,Eco,13,14,0.929,1,0,6.6
+Lithuanians,Archery,11,12,0.917,0,0,5.5
+Lithuanians,Cavalry Archer,11,12,0.917,0,0,5.5
+Lithuanians,Cavalry,12,14,0.857,1,2,8.1
+Lithuanians,Infantry,14,17,0.824,2,0,6.9
+Lithuanians,Siege,6,10,0.6,0,0,3.6
+Lithuanians,Gunpowder,6,6,1.0,0,0,6.0
+Lithuanians,Navy,10,12,0.833,0,0,5.0
+Lithuanians,Monks,12,12,1.0,0,0,6.0
+Lithuanians,Defence,8,9,0.889,1,0,6.3
+Lithuanians,Eco,13,14,0.929,1,0,6.6
+Magyars,Archery,12,12,1.0,0,0,6.0
+Magyars,Cavalry Archer,12,12,1.0,1,0,7.0
+Magyars,Cavalry,14,14,1.0,2,1,9.0
+Magyars,Infantry,14,17,0.824,0,0,4.9
+Magyars,Siege,8,10,0.8,0,0,4.8
+Magyars,Gunpowder,2,6,0.333,0,0,2.0
+Magyars,Navy,11,12,0.917,0,0,5.5
+Magyars,Monks,9,12,0.75,0,0,4.5
+Magyars,Defence,5,9,0.556,0,0,3.3
+Magyars,Eco,12,14,0.857,1,0,6.1
+Malay,Archery,12,12,1.0,0,0,6.0
+Malay,Cavalry Archer,9,12,0.75,0,0,4.5
+Malay,Cavalry,9,14,0.643,1,0,4.9
+Malay,Infantry,15,17,0.882,2,1,8.3
+Malay,Siege,8,10,0.8,0,0,4.8
+Malay,Gunpowder,5,6,0.833,0,0,5.0
+Malay,Navy,11,12,0.917,1,0,6.5
+Malay,Monks,10,12,0.833,0,0,5.0
+Malay,Defence,5,9,0.556,0,0,3.3
+Malay,Eco,12,14,0.857,2,0,7.1
+Malians,Archery,11,12,0.917,0,0,5.5
+Malians,Cavalry Archer,10,12,0.833,0,0,5.0
+Malians,Cavalry,11,14,0.786,1,0,5.7
+Malians,Infantry,14,17,0.824,1,1,6.9
+Malians,Siege,7,10,0.7,0,0,4.2
+Malians,Gunpowder,4,6,0.667,0,0,4.0
+Malians,Navy,10,12,0.833,0,0,5.0
+Malians,Monks,11,12,0.917,0,0,5.5
+Malians,Defence,8,9,0.889,1,0,6.3
+Malians,Eco,13,14,0.929,2,0,7.6
+Mapuche,Archery,9,12,0.75,1,0,5.5
+Mapuche,Cavalry Archer,5,12,0.417,0,1,3.5
+Mapuche,Cavalry,3,14,0.214,1,1,3.3
+Mapuche,Infantry,10,17,0.588,2,0,5.5
+Mapuche,Siege,8,10,0.8,0,0,4.8
+Mapuche,Gunpowder,2,6,0.333,0,0,2.0
+Mapuche,Navy,9,12,0.75,0,0,4.5
+Mapuche,Monks,8,12,0.667,0,0,4.0
+Mapuche,Defence,5,9,0.556,0,0,3.3
+Mapuche,Eco,12,14,0.857,1,0,6.1
+Mayans,Archery,12,12,1.0,2,1,9.0
+Mayans,Cavalry Archer,7,12,0.583,0,0,3.5
+Mayans,Cavalry,3,14,0.214,0,0,1.3
+Mayans,Infantry,15,17,0.882,1,0,6.3
+Mayans,Siege,8,10,0.8,0,0,4.8
+Mayans,Gunpowder,1,6,0.167,0,0,1.0
+Mayans,Navy,11,12,0.917,0,0,5.5
+Mayans,Monks,10,12,0.833,0,0,5.0
+Mayans,Defence,8,9,0.889,0,0,5.3
+Mayans,Eco,13,14,0.929,2,0,7.6
+Mongols,Archery,11,12,0.917,0,0,5.5
+Mongols,Cavalry Archer,11,12,0.917,1,1,7.5
+Mongols,Cavalry,12,14,0.857,1,0,6.1
+Mongols,Infantry,15,17,0.882,0,0,5.3
+Mongols,Siege,10,10,1.0,1,0,7.0
+Mongols,Gunpowder,2,6,0.333,0,0,2.0
+Mongols,Navy,11,12,0.917,0,0,5.5
+Mongols,Monks,7,12,0.583,0,0,3.5
+Mongols,Defence,5,9,0.556,0,0,3.3
+Mongols,Eco,10,14,0.714,2,0,6.3
+Muisca,Archery,11,12,0.917,3,1,9.5
+Muisca,Cavalry Archer,6,12,0.5,0,0,3.0
+Muisca,Cavalry,2,14,0.143,0,0,0.9
+Muisca,Infantry,8,17,0.471,0,1,3.8
+Muisca,Siege,9,10,0.9,0,0,5.4
+Muisca,Gunpowder,1,6,0.167,0,0,1.0
+Muisca,Navy,10,12,0.833,0,0,5.0
+Muisca,Monks,12,12,1.0,1,0,7.0
+Muisca,Defence,5,9,0.556,0,0,3.3
+Muisca,Eco,14,14,1.0,3,0,9.0
+Persians,Archery,10,12,0.833,1,0,6.0
+Persians,Cavalry Archer,11,12,0.917,1,0,6.5
+Persians,Cavalry,13,14,0.929,0,2,7.6
+Persians,Infantry,15,17,0.882,0,0,5.3
+Persians,Siege,8,10,0.8,0,0,4.8
+Persians,Gunpowder,5,6,0.833,0,0,5.0
+Persians,Navy,11,12,0.917,0,0,5.5
+Persians,Monks,7,12,0.583,0,0,3.5
+Persians,Defence,6,9,0.667,1,0,5.0
+Persians,Eco,13,14,0.929,3,0,8.6
+Poles,Archery,11,12,0.917,0,0,5.5
+Poles,Cavalry Archer,8,12,0.667,0,0,4.0
+Poles,Cavalry,11,14,0.786,3,1,8.7
+Poles,Infantry,15,17,0.882,0,1,6.3
+Poles,Siege,8,10,0.8,0,0,4.8
+Poles,Gunpowder,4,6,0.667,0,0,4.0
+Poles,Navy,9,12,0.75,0,0,4.5
+Poles,Monks,9,12,0.75,0,0,4.5
+Poles,Defence,7,9,0.778,0,0,4.7
+Poles,Eco,11,14,0.786,3,0,7.7
+Portuguese,Archery,12,12,1.0,0,0,6.0
+Portuguese,Cavalry Archer,9,12,0.75,0,0,4.5
+Portuguese,Cavalry,12,14,0.857,0,0,5.1
+Portuguese,Infantry,16,17,0.941,0,0,5.6
+Portuguese,Siege,7,10,0.7,0,0,4.2
+Portuguese,Gunpowder,6,6,1.0,1,1,8.0
+Portuguese,Navy,7,12,0.583,2,1,6.5
+Portuguese,Monks,10,12,0.833,0,0,5.0
+Portuguese,Defence,7,9,0.778,0,0,4.7
+Portuguese,Eco,13,14,0.929,2,0,7.6
+Romans,Archery,9,12,0.75,0,0,4.5
+Romans,Cavalry Archer,9,12,0.75,0,0,4.5
+Romans,Cavalry,12,14,0.857,0,1,6.1
+Romans,Infantry,12,17,0.706,2,1,7.2
+Romans,Siege,9,10,0.9,2,0,7.4
+Romans,Gunpowder,1,6,0.167,0,0,1.0
+Romans,Navy,10,12,0.833,1,0,6.0
+Romans,Monks,9,12,0.75,0,0,4.5
+Romans,Defence,6,9,0.667,0,0,4.0
+Romans,Eco,11,14,0.786,1,0,5.7
+Saracens,Archery,12,12,1.0,0,0,6.0
+Saracens,Cavalry Archer,12,12,1.0,0,0,6.0
+Saracens,Cavalry,12,14,0.857,1,1,7.1
+Saracens,Infantry,16,17,0.941,0,0,5.6
+Saracens,Siege,9,10,0.9,1,0,6.4
+Saracens,Gunpowder,5,6,0.833,0,0,5.0
+Saracens,Navy,10,12,0.833,2,0,7.0
+Saracens,Monks,12,12,1.0,1,0,7.0
+Saracens,Defence,7,9,0.778,0,0,4.7
+Saracens,Eco,10,14,0.714,1,0,5.3
+Saxons,Archery,12,12,1.0,0,0,6.0
+Saxons,Cavalry Archer,9,12,0.75,0,0,4.5
+Saxons,Cavalry,11,14,0.786,0,0,4.7
+Saxons,Infantry,16,17,0.941,2,1,8.6
+Saxons,Siege,9,10,0.9,0,0,5.4
+Saxons,Gunpowder,1,6,0.167,0,0,1.0
+Saxons,Navy,8,12,0.667,1,0,5.0
+Saxons,Monks,11,12,0.917,1,0,6.5
+Saxons,Defence,9,9,1.0,1,0,7.0
+Saxons,Eco,13,14,0.929,1,0,6.6
+Shu,Archery,12,12,1.0,2,0,8.0
+Shu,Cavalry Archer,10,12,0.833,0,0,5.0
+Shu,Cavalry,7,14,0.5,0,0,3.0
+Shu,Infantry,15,17,0.882,1,1,7.3
+Shu,Siege,7,10,0.7,1,1,6.2
+Shu,Gunpowder,1,6,0.167,0,0,1.0
+Shu,Navy,11,12,0.917,0,0,5.5
+Shu,Monks,8,12,0.667,0,0,4.0
+Shu,Defence,8,9,0.889,0,0,5.3
+Shu,Eco,12,14,0.857,1,0,6.1
+Sicilians,Archery,10,12,0.833,0,0,5.0
+Sicilians,Cavalry Archer,7,12,0.583,0,0,3.5
+Sicilians,Cavalry,12,14,0.857,1,0,6.1
+Sicilians,Infantry,17,17,1.0,1,1,8.0
+Sicilians,Siege,10,10,1.0,0,0,6.0
+Sicilians,Gunpowder,2,6,0.333,0,0,2.0
+Sicilians,Navy,12,12,1.0,0,0,6.0
+Sicilians,Monks,7,12,0.583,0,0,3.5
+Sicilians,Defence,5,9,0.556,2,0,5.3
+Sicilians,Eco,12,14,0.857,2,0,7.1
+Slavs,Archery,9,12,0.75,0,0,4.5
+Slavs,Cavalry Archer,9,12,0.75,0,0,4.5
+Slavs,Cavalry,13,14,0.929,0,1,6.6
+Slavs,Infantry,17,17,1.0,2,0,8.0
+Slavs,Siege,10,10,1.0,1,0,7.0
+Slavs,Gunpowder,2,6,0.333,0,0,2.0
+Slavs,Navy,10,12,0.833,0,0,5.0
+Slavs,Monks,10,12,0.833,1,0,6.0
+Slavs,Defence,5,9,0.556,1,0,4.3
+Slavs,Eco,11,14,0.786,1,0,5.7
+Spanish,Archery,10,12,0.833,0,0,5.0
+Spanish,Cavalry Archer,9,12,0.75,0,0,4.5
+Spanish,Cavalry,14,14,1.0,0,0,6.0
+Spanish,Infantry,17,17,1.0,0,0,6.0
+Spanish,Siege,7,10,0.7,0,0,4.2
+Spanish,Gunpowder,6,6,1.0,2,0,8.0
+Spanish,Navy,12,12,1.0,0,0,6.0
+Spanish,Monks,12,12,1.0,1,1,8.0
+Spanish,Defence,8,9,0.889,0,0,5.3
+Spanish,Eco,11,14,0.786,3,0,7.7
+Tatars,Archery,11,12,0.917,0,0,5.5
+Tatars,Cavalry Archer,12,12,1.0,2,0,8.0
+Tatars,Cavalry,13,14,0.929,0,1,6.6
+Tatars,Infantry,13,17,0.765,0,0,4.6
+Tatars,Siege,9,10,0.9,1,1,7.4
+Tatars,Gunpowder,5,6,0.833,0,0,5.0
+Tatars,Navy,10,12,0.833,0,0,5.0
+Tatars,Monks,7,12,0.583,0,0,3.5
+Tatars,Defence,5,9,0.556,0,0,3.3
+Tatars,Eco,12,14,0.857,2,0,7.1
+Teutons,Archery,9,12,0.75,0,0,4.5
+Teutons,Cavalry Archer,6,12,0.5,0,0,3.0
+Teutons,Cavalry,11,14,0.786,0,0,4.7
+Teutons,Infantry,17,17,1.0,0,1,7.0
+Teutons,Siege,9,10,0.9,1,0,6.4
+Teutons,Gunpowder,5,6,0.833,0,0,5.0
+Teutons,Navy,10,12,0.833,0,0,5.0
+Teutons,Monks,12,12,1.0,1,0,7.0
+Teutons,Defence,8,9,0.889,3,0,8.3
+Teutons,Eco,12,14,0.857,1,0,6.1
+Tupi,Archery,11,12,0.917,2,1,8.5
+Tupi,Cavalry Archer,6,12,0.5,0,0,3.0
+Tupi,Cavalry,2,14,0.143,0,0,0.9
+Tupi,Infantry,10,17,0.588,0,1,4.5
+Tupi,Siege,8,10,0.8,0,0,4.8
+Tupi,Gunpowder,1,6,0.167,0,0,1.0
+Tupi,Navy,10,12,0.833,0,0,5.0
+Tupi,Monks,9,12,0.75,0,0,4.5
+Tupi,Defence,6,9,0.667,0,0,4.0
+Tupi,Eco,11,14,0.786,2,0,6.7
+Turks,Archery,10,12,0.833,0,0,5.0
+Turks,Cavalry Archer,12,12,1.0,1,0,7.0
+Turks,Cavalry,13,14,0.929,1,0,6.6
+Turks,Infantry,14,17,0.824,0,0,4.9
+Turks,Siege,7,10,0.7,0,0,4.2
+Turks,Gunpowder,6,6,1.0,3,0,9.0
+Turks,Navy,11,12,0.917,0,0,5.5
+Turks,Monks,9,12,0.75,0,0,4.5
+Turks,Defence,9,9,1.0,0,0,6.0
+Turks,Eco,12,14,0.857,1,0,6.1
+Varangians,Archery,10,12,0.833,0,0,5.0
+Varangians,Cavalry Archer,8,12,0.667,0,0,4.0
+Varangians,Cavalry,13,14,0.929,2,1,8.6
+Varangians,Infantry,16,17,0.941,2,0,7.6
+Varangians,Siege,9,10,0.9,0,0,5.4
+Varangians,Gunpowder,1,6,0.167,0,0,1.0
+Varangians,Navy,9,12,0.75,1,0,5.5
+Varangians,Monks,8,12,0.667,0,0,4.0
+Varangians,Defence,6,9,0.667,0,0,4.0
+Varangians,Eco,13,14,0.929,1,0,6.6
+Vietnamese,Archery,12,12,1.0,1,2,9.0
+Vietnamese,Cavalry Archer,11,12,0.917,0,0,5.5
+Vietnamese,Cavalry,11,14,0.786,1,0,5.7
+Vietnamese,Infantry,15,17,0.882,0,0,5.3
+Vietnamese,Siege,7,10,0.7,0,0,4.2
+Vietnamese,Gunpowder,5,6,0.833,0,0,5.0
+Vietnamese,Navy,10,12,0.833,0,0,5.0
+Vietnamese,Monks,9,12,0.75,0,0,4.5
+Vietnamese,Defence,8,9,0.889,0,0,5.3
+Vietnamese,Eco,13,14,0.929,2,0,7.6
+Vikings,Archery,11,12,0.917,1,0,6.5
+Vikings,Cavalry Archer,6,12,0.5,0,0,3.0
+Vikings,Cavalry,9,14,0.643,0,0,3.9
+Vikings,Infantry,15,17,0.882,2,1,8.3
+Vikings,Siege,9,10,0.9,0,0,5.4
+Vikings,Gunpowder,1,6,0.167,0,0,1.0
+Vikings,Navy,7,12,0.583,1,0,4.5
+Vikings,Monks,7,12,0.583,0,0,3.5
+Vikings,Defence,8,9,0.889,0,0,5.3
+Vikings,Eco,12,14,0.857,1,0,6.1
+Wei,Archery,11,12,0.917,0,0,5.5
+Wei,Cavalry Archer,10,12,0.833,0,1,6.0
+Wei,Cavalry,10,14,0.714,2,1,7.3
+Wei,Infantry,14,17,0.824,0,0,4.9
+Wei,Siege,8,10,0.8,1,0,5.8
+Wei,Gunpowder,1,6,0.167,0,0,1.0
+Wei,Navy,9,12,0.75,0,0,4.5
+Wei,Monks,8,12,0.667,0,0,4.0
+Wei,Defence,7,9,0.778,0,0,4.7
+Wei,Eco,12,14,0.857,2,0,7.1
+Wu,Archery,10,12,0.833,0,1,6.0
+Wu,Cavalry Archer,8,12,0.667,0,0,4.0
+Wu,Cavalry,11,14,0.786,0,0,4.7
+Wu,Infantry,16,17,0.941,2,1,8.6
+Wu,Siege,6,10,0.6,1,0,4.6
+Wu,Gunpowder,1,6,0.167,0,0,1.0
+Wu,Navy,11,12,0.917,2,0,7.5
+Wu,Monks,10,12,0.833,0,0,5.0
+Wu,Defence,6,9,0.667,0,0,4.0
+Wu,Eco,13,14,0.929,1,0,6.6
